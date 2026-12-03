@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
 import worker, { validateReference } from '../src/worker.mjs';
-import { DEMO } from '../src/demo.mjs';
+import { DEMO, DEMO_ZH } from '../src/demo.mjs';
 import { SITE } from '../src/config.mjs';
 import { documents, aiLinks } from '../src/docs.mjs';
 import { etDate, resetAt, normalize, matchAnswer, TIERS } from '../public/rules.mjs';
@@ -13,6 +13,7 @@ function database(){
   const db=new DatabaseSync(':memory:');
   db.exec(readFileSync(new URL('../migrations/0001_initial.sql',import.meta.url),'utf8'));
   db.exec(readFileSync(new URL('../migrations/0002_pause.sql',import.meta.url),'utf8'));
+  db.exec(readFileSync(new URL('../migrations/0003_run_language.sql',import.meta.url),'utf8'));
   const prepare=sql=>({
     bind(...args){
       const s=db.prepare(sql);
@@ -46,6 +47,32 @@ test('reference import validates date, question identity and tier whitelist',()=
   assert.equal(validateReference(today,reveal,date).prompts.length,7);
   assert.throws(()=>validateReference(today,{...reveal,date:'2026-10-18'},date));
   reveal.prompts[0].text='Different question';assert.throws(()=>validateReference(today,reveal,date));
+});
+test('Chinese sample answers score in a separate practice run and stay in Chinese on reload and review',async()=>{
+  const s=service();
+  const {body:english}=await s.call('/api/start',{});
+  const {body:chinese}=await s.call('/api/start',{lang:'zh'});
+  const id=chinese.runId;
+  assert.equal(chinese.mode,'practice');
+  assert.notEqual(id,english.runId);
+  assert.equal((await s.call('/api/today?lang=zh')).body.prompts[0].answers,undefined);
+  assert.equal((await s.call('/api/review?run='+id)).status,403);
+  const invalid=await s.call('/api/answer',{runId:id,round:0,answer:'酸辣土刀丝'});
+  assert.equal(invalid.body.rejected,true);
+  const aliases=['馬鈴薯泥','獅子','乔丹','Ｗ','公交车站','意大利','复联'];
+  for(const [round,answer] of aliases.entries()){
+    const {body}=await s.call('/api/answer',{runId:id,round,answer});
+    assert.ok(body.result?.score>0,answer);
+    if(round<6)await s.call('/api/next',{runId:id});
+  }
+  const {body:saved}=await s.call('/api/state?run='+id);
+  assert.equal(saved.completed,true);
+  assert.equal(saved.prompts[0].text,DEMO_ZH.prompts[0].text);
+  assert.equal(saved.results[3].answer,'钨');
+  const {body:review}=await s.call('/api/review?run='+id);
+  assert.equal(review.population,0);
+  assert.equal(review.prompts[0].text,DEMO_ZH.prompts[0].text);
+  assert.equal((await s.call('/api/start',{})).body.runId,english.runId);
 });
 test('seven rounds are scored on server; retries cannot duplicate points; other browsers cannot read the run',async()=>{
   const s=service();let{body:game}=await s.call('/api/start',{});const id=game.runId;

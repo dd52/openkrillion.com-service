@@ -14,7 +14,7 @@ Daily resets at midnight America/New_York. Practice is separate. Guest settings 
 
 ## Pages
 - [Play and expandable guide](https://openkrillion.com/)
-- [Chinese help and AI questions](https://openkrillion.com/?lang=zh)
+- [Simplified Chinese practice and AI questions](https://openkrillion.com/?lang=zh)
 - [Privacy](https://openkrillion.com/privacy)
 - [About](https://openkrillion.com/about)
 - [Pricing](https://openkrillion.com/pricing.md)

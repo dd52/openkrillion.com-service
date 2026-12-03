@@ -1,0 +1,5460 @@
+{
+  "source": "ProtoQA crowdsourced development split",
+  "attribution": "Michael Boratko, Xiang Lorraine Li, Tim O’Gorman, Rajarshi Das, Dan Le, and Andrew McCallum (2020)",
+  "paper": "https://aclanthology.org/2020.emnlp-main.85/",
+  "sourceFile": "https://github.com/iesl/protoqa-data/blob/master/data/dev/dev.crowdsourced.jsonl",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://github.com/iesl/protoqa-data/blob/master/LICENSE",
+  "lang": "en",
+  "reviewStatus": "draft",
+  "adaptation": "Selected prompts with six or more usable answer groups, chose display answers by response count, normalized aliases, and assigned provisional tiers.",
+  "tierMethod": "Survey response share by group: 20%+ plankton, 10%+ schooler, 5%+ rare, below 5% deepcut. Editorial tiers require review.",
+  "prompts": [
+    {
+      "id": "protoqa-r1q1",
+      "text": "Name something that is hard to guess about a person you are just meeting.",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "age",
+          "tier": "plankton",
+          "aliases": [
+            "birthday",
+            "their age",
+            "birthday date",
+            "zodiac sign",
+            "birth place",
+            "sign",
+            "year old"
+          ],
+          "responseCount": 35
+        },
+        {
+          "answer": "favorite color",
+          "tier": "plankton",
+          "aliases": [
+            "thoughts",
+            "personality",
+            "favorite food",
+            "their thoughts",
+            "bad habits",
+            "self esteem",
+            "thought",
+            "who they like",
+            "your interests",
+            "music taste",
+            "favorite movie",
+            "if you like someone",
+            "the feelings",
+            "pleasures",
+            "favorite song",
+            "will have good feelings",
+            "honesty",
+            "color",
+            "dreams",
+            "food taste",
+            "trust",
+            "his favorite color"
+          ],
+          "responseCount": 28
+        },
+        {
+          "answer": "name",
+          "tier": "schooler",
+          "aliases": [
+            "last name"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "past",
+          "tier": "schooler",
+          "aliases": [
+            "job",
+            "his virginity",
+            "their house",
+            "traumas",
+            "religion",
+            "salary",
+            "his religion",
+            "education"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "dad's name",
+          "tier": "rare",
+          "aliases": [
+            "who are your parents",
+            "mother's name",
+            "parents name",
+            "partner"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "weight",
+          "tier": "rare",
+          "aliases": [
+            "iq",
+            "height",
+            "allergies"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "underwear",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q2",
+      "text": "What could be some of the reasons you could be called to your kid's school?",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "misbehavior",
+          "tier": "plankton",
+          "aliases": [
+            "bad behavior",
+            "behavior",
+            "bullying",
+            "lacks of regulations",
+            "trouble",
+            "ticket",
+            "disobedience",
+            "bad corporation",
+            "antics",
+            "bad behaviour",
+            "conduct",
+            "he behaved badly",
+            "bad character",
+            "misbehave",
+            "misbehaving",
+            "problem in classes",
+            "indiscipline"
+          ],
+          "responseCount": 33
+        },
+        {
+          "answer": "fight",
+          "tier": "plankton",
+          "aliases": [
+            "fights",
+            "a fight",
+            "for an argument",
+            "fighting",
+            "party",
+            "for hitting another child",
+            "they were fighting"
+          ],
+          "responseCount": 30
+        },
+        {
+          "answer": "disease",
+          "tier": "schooler",
+          "aliases": [
+            "an emergency",
+            "they are sick",
+            "accident",
+            "diseased",
+            "disease and fights",
+            "injury",
+            "got hurt",
+            "sick",
+            "emergency"
+          ],
+          "responseCount": 16
+        },
+        {
+          "answer": "bad grades",
+          "tier": "rare",
+          "aliases": [
+            "ratings",
+            "study"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "they miss a class",
+          "tier": "rare",
+          "aliases": [
+            "they left the breakfast",
+            "doesn't go to school",
+            "for missing class",
+            "absence",
+            "they don't attend classes"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "good grades",
+          "tier": "deepcut",
+          "aliases": [
+            "congratulate me"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "discussion",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "tuition fees",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q3",
+      "text": "Name something a monk probably would not own.",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "gun",
+          "tier": "plankton",
+          "aliases": [
+            "guns",
+            "arm",
+            "weapon",
+            "weapons"
+          ],
+          "responseCount": 22
+        },
+        {
+          "answer": "sex toy",
+          "tier": "schooler",
+          "aliases": [
+            "pornography",
+            "preservative",
+            "porn movie",
+            "playboy magazine",
+            "porn magazine",
+            "lingerie",
+            "a vibrator",
+            "sex toys",
+            "porn",
+            "sexual desire",
+            "condom",
+            "playboy"
+          ],
+          "responseCount": 18
+        },
+        {
+          "answer": "car",
+          "tier": "schooler",
+          "aliases": [
+            "phone",
+            "smartphone",
+            "cell phone",
+            "a gaming console",
+            "watch"
+          ],
+          "responseCount": 16
+        },
+        {
+          "answer": "drugs",
+          "tier": "schooler",
+          "aliases": [
+            "beer",
+            "drug",
+            "weed",
+            "alcohol",
+            "cigars"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "wife",
+          "tier": "rare",
+          "aliases": [
+            "have relationships",
+            "have sex"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "money",
+          "tier": "rare",
+          "aliases": [
+            "jewelry",
+            "gold"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "cross",
+          "tier": "deepcut",
+          "aliases": [
+            "bible",
+            "scapular"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "hair",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "pants",
+          "tier": "deepcut",
+          "aliases": [
+            "clothes"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "tattoo",
+          "tier": "deepcut",
+          "aliases": [
+            "piercings"
+          ],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q5",
+      "text": "Name something that people usually do before they leave the house for work?",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "bath",
+          "tier": "plankton",
+          "aliases": [
+            "shower",
+            "take a bath",
+            "get a shower",
+            "brush their teeth",
+            "go to the bathroom",
+            "showering",
+            "wash",
+            "defecate",
+            "teeth brushing"
+          ],
+          "responseCount": 43
+        },
+        {
+          "answer": "have breakfast",
+          "tier": "plankton",
+          "aliases": [
+            "eat",
+            "breakfast",
+            "drink coffee",
+            "eat something"
+          ],
+          "responseCount": 30
+        },
+        {
+          "answer": "dress",
+          "tier": "rare",
+          "aliases": [
+            "dress up"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "grab keys",
+          "tier": "rare",
+          "aliases": [
+            "lock the door",
+            "take the keys",
+            "close the door",
+            "close the house",
+            "turn the lights off",
+            "phone"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "brush",
+          "tier": "rare",
+          "aliases": [
+            "looking",
+            "comb",
+            "look in the mirror"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "say gooobye",
+          "tier": "deepcut",
+          "aliases": [
+            "sons",
+            "say goodbye"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "jogging",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "pray",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q7",
+      "text": "Name a vegetable that is about as big as your head.",
+      "respondentCount": 99,
+      "answers": [
+        {
+          "answer": "pumpkin",
+          "tier": "plankton",
+          "aliases": [
+            "auyama",
+            "pumking",
+            "calabaza pumking"
+          ],
+          "responseCount": 54
+        },
+        {
+          "answer": "cabbage",
+          "tier": "plankton",
+          "aliases": [
+            "lettuce"
+          ],
+          "responseCount": 21
+        },
+        {
+          "answer": "watermelon",
+          "tier": "schooler",
+          "aliases": [
+            "melon",
+            "cantaloupe"
+          ],
+          "responseCount": 17
+        },
+        {
+          "answer": "cucumber",
+          "tier": "deepcut",
+          "aliases": [
+            "zucchini"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "cauliflower",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "potato",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "tomato",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q8",
+      "text": "Name a luxury people give up while traveling.",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "house",
+          "tier": "plankton",
+          "aliases": [
+            "bed",
+            "sleep",
+            "own house",
+            "leave home",
+            "sleep in a bed",
+            "sleep comfortable",
+            "home comfort",
+            "the home envoirment",
+            "soft beds",
+            "sleep late",
+            "home",
+            "bedding",
+            "your home"
+          ],
+          "responseCount": 23
+        },
+        {
+          "answer": "car",
+          "tier": "schooler",
+          "aliases": [
+            "luxury cars",
+            "own car",
+            "a lot of vehicles"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "tv",
+          "tier": "schooler",
+          "aliases": [
+            "phone",
+            "read",
+            "television",
+            "computer",
+            "headphones"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "bathroom",
+          "tier": "schooler",
+          "aliases": [
+            "toilet"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "hotel room",
+          "tier": "schooler",
+          "aliases": [
+            "restaurant",
+            "baggage",
+            "suitcase",
+            "hotel"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "clothes",
+          "tier": "rare",
+          "aliases": [
+            "watch",
+            "jewelry",
+            "bracelets",
+            "sunglasses",
+            "pajama"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "comfort",
+          "tier": "rare",
+          "aliases": [
+            "air conditioning"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "wine",
+          "tier": "deepcut",
+          "aliases": [
+            "home food",
+            "eat",
+            "drinks"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "family",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "your intimacy",
+          "tier": "deepcut",
+          "aliases": [
+            "privacy"
+          ],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q9",
+      "text": "Name a sport that requires a lot of equipment.",
+      "respondentCount": 99,
+      "answers": [
+        {
+          "answer": "football",
+          "tier": "plankton",
+          "aliases": [
+            "american football",
+            "rugby",
+            "nfl"
+          ],
+          "responseCount": 36
+        },
+        {
+          "answer": "hockey",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 23
+        },
+        {
+          "answer": "soccer",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "baseball",
+          "tier": "rare",
+          "aliases": [
+            "basseball"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "golf",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "motocross",
+          "tier": "deepcut",
+          "aliases": [
+            "races",
+            "car racing",
+            "formula 1"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "basketball",
+          "tier": "deepcut",
+          "aliases": [
+            "hoops"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "fencing",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "high jump",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "sky-diving",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "snowboard",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "swimming",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "tennis",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q10",
+      "text": "Name something people might turn their garage into.",
+      "respondentCount": 81,
+      "answers": [
+        {
+          "answer": "room",
+          "tier": "plankton",
+          "aliases": [
+            "game room",
+            "courtyard",
+            "gym",
+            "party room",
+            "family room",
+            "movie theater",
+            "work out room",
+            "garden",
+            "weight room",
+            "yard",
+            "play room",
+            "pool",
+            "games room"
+          ],
+          "responseCount": 29
+        },
+        {
+          "answer": "store",
+          "tier": "plankton",
+          "aliases": [
+            "office",
+            "restaurant",
+            "shop",
+            "business",
+            "carwash",
+            "garage sale",
+            "thrift store",
+            "garage sales"
+          ],
+          "responseCount": 17
+        },
+        {
+          "answer": "workshop",
+          "tier": "schooler",
+          "aliases": [
+            "studio",
+            "a studio"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "bar",
+          "tier": "schooler",
+          "aliases": [
+            "cinema",
+            "tavern",
+            "a tavern",
+            "bowling alley",
+            "pub"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "bedroom",
+          "tier": "rare",
+          "aliases": [
+            "man cave",
+            "home"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "storage",
+          "tier": "rare",
+          "aliases": [
+            "warehouse",
+            "tools",
+            "bikes"
+          ],
+          "responseCount": 6
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q11",
+      "text": "Name something that keeps children safe.",
+      "respondentCount": 97,
+      "answers": [
+        {
+          "answer": "helmet",
+          "tier": "plankton",
+          "aliases": [
+            "belt",
+            "safety belt",
+            "seat belts",
+            "seatbelt",
+            "car seat",
+            "car children chair"
+          ],
+          "responseCount": 40
+        },
+        {
+          "answer": "parents",
+          "tier": "schooler",
+          "aliases": [
+            "baby sitter",
+            "people",
+            "the mom",
+            "supervision",
+            "kindergarten",
+            "parental supervision"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "911",
+          "tier": "schooler",
+          "aliases": [
+            "police"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "cot",
+          "tier": "rare",
+          "aliases": [
+            "teddy",
+            "cradle",
+            "pillow",
+            "baby bed",
+            "crib",
+            "toys"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "locks",
+          "tier": "rare",
+          "aliases": [
+            "fence",
+            "corral",
+            "railings",
+            "railing",
+            "doors"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "watch out",
+          "tier": "rare",
+          "aliases": [
+            "save life",
+            "watch",
+            "stranger danger",
+            "sleep",
+            "vegetables",
+            "rules"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "diapers",
+          "tier": "rare",
+          "aliases": [
+            "coats",
+            "clothes",
+            "baby bottles"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "vaccines",
+          "tier": "deepcut",
+          "aliases": [
+            "doctor",
+            "medicine"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "cameras",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "walker",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q12",
+      "text": "Name somewhere that has a pole.",
+      "respondentCount": 90,
+      "answers": [
+        {
+          "answer": "street",
+          "tier": "plankton",
+          "aliases": [
+            "avenue",
+            "sidewalk",
+            "traffic light",
+            "streets",
+            "square",
+            "highway",
+            "the streets",
+            "new york city",
+            "the street",
+            "avenues",
+            "electric fences",
+            "corner",
+            "corner of avenue",
+            "new york",
+            "parking lot"
+          ],
+          "responseCount": 56
+        },
+        {
+          "answer": "strip club",
+          "tier": "schooler",
+          "aliases": [
+            "bar",
+            "disco",
+            "movie theater",
+            "nightclub",
+            "striptease",
+            "striptease club"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "north pole",
+          "tier": "rare",
+          "aliases": [
+            "the north pole"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "wall",
+          "tier": "deepcut",
+          "aliases": [
+            "courtyard",
+            "my wall"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "flag",
+          "tier": "deepcut",
+          "aliases": [
+            "flag pole"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "park",
+          "tier": "deepcut",
+          "aliases": [
+            "the park"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "golf course",
+          "tier": "deepcut",
+          "aliases": [
+            "soccer field",
+            "stadium"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "fire station",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q14",
+      "text": "Name something that gets caught in your hair.",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "gum",
+          "tier": "plankton",
+          "aliases": [
+            "bubble gum",
+            "chewing gum"
+          ],
+          "responseCount": 23
+        },
+        {
+          "answer": "hair comb",
+          "tier": "plankton",
+          "aliases": [
+            "brush",
+            "comb",
+            "brush hair"
+          ],
+          "responseCount": 21
+        },
+        {
+          "answer": "hook",
+          "tier": "schooler",
+          "aliases": [
+            "cap",
+            "hair hook",
+            "necklace",
+            "band",
+            "earring",
+            "chain",
+            "hooks",
+            "glasses",
+            "gripper",
+            "headband"
+          ],
+          "responseCount": 16
+        },
+        {
+          "answer": "lice",
+          "tier": "schooler",
+          "aliases": [
+            "lies",
+            "bugs",
+            "fleas",
+            "louse",
+            "bee"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "dust",
+          "tier": "schooler",
+          "aliases": [
+            "dirt",
+            "powder",
+            "smoke",
+            "sand",
+            "snow"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "leaf",
+          "tier": "rare",
+          "aliases": [
+            "leaves",
+            "a leaf"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "dandruff",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "fingers",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "thread",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "trash",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q16",
+      "text": "Name a piece of equipment that you are likely to find at your office and not at home?",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "printer",
+          "tier": "plankton",
+          "aliases": [
+            "photocopier",
+            "fax",
+            "copier",
+            "fax machine",
+            "copiers",
+            "multifunction printer"
+          ],
+          "responseCount": 37
+        },
+        {
+          "answer": "desk",
+          "tier": "schooler",
+          "aliases": [
+            "file cabinet",
+            "office cabinets",
+            "desks",
+            "safe"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "computer",
+          "tier": "schooler",
+          "aliases": [
+            "pc",
+            "server",
+            "my computer",
+            "laptop",
+            "internet switch"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "stapler",
+          "tier": "schooler",
+          "aliases": [
+            "clips",
+            "clip",
+            "electric stapler",
+            "staples"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "pencil",
+          "tier": "schooler",
+          "aliases": [
+            "files",
+            "calculator",
+            "pen",
+            "archive",
+            "notebooks"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "automatic drip coffee makers",
+          "tier": "rare",
+          "aliases": [
+            "paper shredder",
+            "vending machine",
+            "microwave",
+            "business telephone system"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "typewriter",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "soccer",
+          "tier": "deepcut",
+          "aliases": [
+            "chess"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "security system",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q19",
+      "text": "Name a cause you are likely to donate to.",
+      "respondentCount": 93,
+      "answers": [
+        {
+          "answer": "cancer",
+          "tier": "plankton",
+          "aliases": [
+            "kids with cancer",
+            "fight against cancer",
+            "people with cancer",
+            "breast cancer",
+            "person with cancer",
+            "cancer cure",
+            "cancer research"
+          ],
+          "responseCount": 34
+        },
+        {
+          "answer": "children",
+          "tier": "schooler",
+          "aliases": [
+            "orphans",
+            "children poverty",
+            "teleton",
+            "children with autism",
+            "homeless children",
+            "kids from the street",
+            "children with cancer",
+            "hungry kids",
+            "poor kids",
+            "kids in africa"
+          ],
+          "responseCount": 16
+        },
+        {
+          "answer": "poverty",
+          "tier": "schooler",
+          "aliases": [
+            "help people",
+            "hungry",
+            "people affected by war",
+            "refugees",
+            "malnutrition",
+            "homeless",
+            "solidarity",
+            "food"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "blood",
+          "tier": "rare",
+          "aliases": [
+            "american red cross",
+            "red cross"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "charity",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "dead",
+          "tier": "rare",
+          "aliases": [
+            "death",
+            "aids",
+            "aids victims"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "family emergency",
+          "tier": "deepcut",
+          "aliases": [
+            "elders",
+            "family"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "climate warming",
+          "tier": "deepcut",
+          "aliases": [
+            "greenpeace",
+            "charity in natural disasters",
+            "earthquake"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "animal protection",
+          "tier": "deepcut",
+          "aliases": [
+            "dog's rescue",
+            "protect animals"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "god",
+          "tier": "deepcut",
+          "aliases": [
+            "gospel"
+          ],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q20",
+      "text": "Name something they give away free to attract customers to a store.",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "food",
+          "tier": "plankton",
+          "aliases": [
+            "candies",
+            "sweet",
+            "candy",
+            "food samples",
+            "appetizer",
+            "cake",
+            "hotdogs",
+            "cookies",
+            "sausages"
+          ],
+          "responseCount": 34
+        },
+        {
+          "answer": "samples",
+          "tier": "plankton",
+          "aliases": [
+            "sample",
+            "free samples",
+            "tests",
+            "free trial",
+            "products",
+            "free examples"
+          ],
+          "responseCount": 26
+        },
+        {
+          "answer": "coupons",
+          "tier": "schooler",
+          "aliases": [
+            "coupon",
+            "offers",
+            "gift card",
+            "tickets",
+            "purchase coupons",
+            "discount",
+            "discount coupons"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "coffee",
+          "tier": "rare",
+          "aliases": [
+            "water",
+            "juice"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "brochures",
+          "tier": "rare",
+          "aliases": [
+            "advertising flyers",
+            "signs",
+            "calendar"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "fragrance",
+          "tier": "deepcut",
+          "aliases": [
+            "scent"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "plastic bags",
+          "tier": "deepcut",
+          "aliases": [
+            "pen",
+            "tshirts",
+            "toys"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "an iphone",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q3",
+      "text": "Name a popular dish made with cheese.",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "pizza",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 27
+        },
+        {
+          "answer": "mac and cheese",
+          "tier": "plankton",
+          "aliases": [
+            "macaroni and cheese",
+            "macaroni",
+            "mac n cheese",
+            "macaroni with three cheeses",
+            "beer mac n cheese",
+            "macaroni with cheeses",
+            "arizona cheese crisp"
+          ],
+          "responseCount": 25
+        },
+        {
+          "answer": "cheese bread",
+          "tier": "schooler",
+          "aliases": [
+            "burger",
+            "hamburger",
+            "hot dog",
+            "reuben sandwich",
+            "bread with cheese"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "cheesecake",
+          "tier": "rare",
+          "aliases": [
+            "pasty"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "lasagna",
+          "tier": "rare",
+          "aliases": [
+            "spaghetti",
+            "pasta"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "fondue",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "cachapa",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "nachos",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "quesadilla",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "aligot",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "arepa",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "cheese crisp",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "cheese noodles",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "ricotta",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "tartiflette",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "cheese sticks",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q4",
+      "text": "Name a reason why someone would wear gloves.",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "cold",
+          "tier": "plankton",
+          "aliases": [
+            "not get burned",
+            "cold weather",
+            "snow",
+            "cool",
+            "very cold",
+            "grabbing something hot",
+            "hot",
+            "cook",
+            "it's cold outside",
+            "temperature",
+            "shoveling snow",
+            "the cold"
+          ],
+          "responseCount": 38
+        },
+        {
+          "answer": "cleaning",
+          "tier": "schooler",
+          "aliases": [
+            "wash bathrooms",
+            "clean the house",
+            "wash dishes",
+            "to wash",
+            "clean poop",
+            "scrub",
+            "pick up trash"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "surgery",
+          "tier": "schooler",
+          "aliases": [
+            "exam",
+            "to keep their hand cleans",
+            "operation",
+            "for operate",
+            "he is a nurse",
+            "germ",
+            "allergy",
+            "the germs"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "protection",
+          "tier": "rare",
+          "aliases": [
+            "to protect",
+            "hand care",
+            "to protect your hands",
+            "protect my hands",
+            "take care of the hands"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "work",
+          "tier": "rare",
+          "aliases": [
+            "touch dangerous substances",
+            "weld",
+            "to do a work",
+            "for work"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "boxing",
+          "tier": "rare",
+          "aliases": [
+            "to do exercise",
+            "sports",
+            "fight",
+            "lifting weights"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "not get dirty",
+          "tier": "rare",
+          "aliases": [
+            "not getting dirty",
+            "hard work",
+            "dirt",
+            "not to get dirty"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "hygiene",
+          "tier": "deepcut",
+          "aliases": [
+            "they don't like touch things"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "not to cut yourself",
+          "tier": "deepcut",
+          "aliases": [
+            "cutting down tree"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "because it's cool",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q5",
+      "text": "Name a sign that two people are friends.",
+      "respondentCount": 91,
+      "answers": [
+        {
+          "answer": "hug",
+          "tier": "plankton",
+          "aliases": [
+            "hugs",
+            "love",
+            "they hug",
+            "treatment",
+            "they smile",
+            "smiles",
+            "affected",
+            "regards",
+            "physical contact",
+            "smile",
+            "giving kisses on the cheek",
+            "hug and laughs",
+            "kiss",
+            "fellowship",
+            "the way to treat"
+          ],
+          "responseCount": 35
+        },
+        {
+          "answer": "trust",
+          "tier": "plankton",
+          "aliases": [
+            "confidence",
+            "loyalty",
+            "they know each other secrets",
+            "confiance"
+          ],
+          "responseCount": 19
+        },
+        {
+          "answer": "they spend a lot of time together",
+          "tier": "schooler",
+          "aliases": [
+            "they are always together",
+            "always seen together",
+            "hang out",
+            "hang out together",
+            "time spent together",
+            "go out often",
+            "they go together",
+            "walk together",
+            "spending time together"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "they talk a lot",
+          "tier": "schooler",
+          "aliases": [
+            "talk",
+            "they're talk even when they're on bathroom",
+            "they say hi to each other",
+            "they talk frequently",
+            "they talk a long time",
+            "talk too much",
+            "secrets are shared",
+            "the way to talk",
+            "they talk everyday"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "laughs",
+          "tier": "deepcut",
+          "aliases": [
+            "jokes",
+            "they tell jokes each other"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "calls",
+          "tier": "deepcut",
+          "aliases": [
+            "communication"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "greeting",
+          "tier": "deepcut",
+          "aliases": [
+            "handshakes"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "they support each other",
+          "tier": "deepcut",
+          "aliases": [
+            "support"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "when they treat well",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q6",
+      "text": "Name something around the house that’s often replaced.",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "light bulbs",
+          "tier": "plankton",
+          "aliases": [
+            "lamps",
+            "glass light",
+            "lights bulbs"
+          ],
+          "responseCount": 23
+        },
+        {
+          "answer": "toilet paper",
+          "tier": "schooler",
+          "aliases": [
+            "toothpaste",
+            "paper",
+            "soap",
+            "toothbrush"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "broom",
+          "tier": "rare",
+          "aliases": [
+            "hose",
+            "bags",
+            "cleaning articles",
+            "brush",
+            "garbage disposal"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "food",
+          "tier": "rare",
+          "aliases": [
+            "vegetable",
+            "spices"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "furniture",
+          "tier": "rare",
+          "aliases": [
+            "chairs",
+            "fridge"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "curtains",
+          "tier": "rare",
+          "aliases": [
+            "carpet",
+            "blankets"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "tv",
+          "tier": "rare",
+          "aliases": [
+            "computer",
+            "speaker",
+            "power strips"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "plants",
+          "tier": "rare",
+          "aliases": [
+            "grass",
+            "vase water",
+            "flowers"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "paint",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "painting",
+          "tier": "deepcut",
+          "aliases": [
+            "wall painting"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "dishes",
+          "tier": "deepcut",
+          "aliases": [
+            "ceramic"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "batteries",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "fence",
+          "tier": "deepcut",
+          "aliases": [
+            "door"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "keys",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "dog",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "water filter",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q7",
+      "text": "Name something parents tell their kids not to do",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "antics",
+          "tier": "plankton",
+          "aliases": [
+            "waste food",
+            "run with scissors",
+            "behave badly",
+            "take something",
+            "disrespect",
+            "talk",
+            "jump on the beds",
+            "loudly",
+            "loud",
+            "do so loudly",
+            "jump on the bed",
+            "cry",
+            "jump",
+            "write on the walls",
+            "take the parent's car",
+            "touch something",
+            "misbehave",
+            "touch",
+            "play",
+            "scream",
+            "play on the floor",
+            "break the rules"
+          ],
+          "responseCount": 31
+        },
+        {
+          "answer": "smoke",
+          "tier": "schooler",
+          "aliases": [
+            "drink alcohol",
+            "get high",
+            "consume drugs"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "fight",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "steal",
+          "tier": "rare",
+          "aliases": [
+            "rob",
+            "kill"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "run",
+          "tier": "rare",
+          "aliases": [
+            "run in circles"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "lie",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "tell bad words",
+          "tier": "deepcut",
+          "aliases": [
+            "say bad words",
+            "bad words"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "talk to strangers",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "cross the street alone",
+          "tier": "deepcut",
+          "aliases": [
+            "go to the street",
+            "go outside alone"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "see pornography",
+          "tier": "deepcut",
+          "aliases": [
+            "have sex"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "have a boyfriend",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "be gay",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "sleep so much",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q8",
+      "text": "Name a job where you have to be awake at night.",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "vigilant",
+          "tier": "plankton",
+          "aliases": [
+            "security",
+            "security guard",
+            "watchman",
+            "watchmen",
+            "guard",
+            "watchers",
+            "escort",
+            "keeper",
+            "vigilante"
+          ],
+          "responseCount": 63
+        },
+        {
+          "answer": "doctor",
+          "tier": "schooler",
+          "aliases": [
+            "nurse",
+            "surgeon",
+            "pharmacist",
+            "emergency doctor"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "bartender",
+          "tier": "rare",
+          "aliases": [
+            "dj",
+            "bar",
+            "barman",
+            "bar's guard"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "police",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "fast food",
+          "tier": "rare",
+          "aliases": [
+            "bakery",
+            "mesonero",
+            "mcdonald"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "air traffic operator",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "programmer",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "taxi",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q9",
+      "text": "Name a complaint people have about their gym instructors.",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "strict",
+          "tier": "plankton",
+          "aliases": [
+            "fatigue",
+            "demanding",
+            "very strict",
+            "very demanding",
+            "too demanding",
+            "it hurts",
+            "very hard",
+            "too hard",
+            "they are very strict",
+            "sweat",
+            "painful",
+            "torture",
+            "they are too bossy",
+            "they are demanding",
+            "pain",
+            "too intense",
+            "shout",
+            "a lot of exercise",
+            "they are very demanding",
+            "overexertion",
+            "do it",
+            "scream",
+            "is very strict",
+            "hard work",
+            "performance",
+            "exercise",
+            "they are very hard"
+          ],
+          "responseCount": 41
+        },
+        {
+          "answer": "schedule",
+          "tier": "schooler",
+          "aliases": [
+            "lack of attention",
+            "insufficient attention",
+            "being boring",
+            "not receiving attention",
+            "time on phone",
+            "not attend",
+            "very fast",
+            "occupied",
+            "bad attention",
+            "lack attention",
+            "time",
+            "little interest"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "bullying",
+          "tier": "schooler",
+          "aliases": [
+            "rudeness",
+            "too rude",
+            "they are very rude",
+            "disrespectful",
+            "rude",
+            "embittered",
+            "they are mean",
+            "angry",
+            "fight"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "fat",
+          "tier": "schooler",
+          "aliases": [
+            "bad explanation of exercises",
+            "bad work",
+            "that are not taken care of as it should be",
+            "does not show the exercises the right way",
+            "bad training",
+            "lack of preparation",
+            "do not stretch well",
+            "they don't exercise"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "they have a bad smell",
+          "tier": "rare",
+          "aliases": [
+            "they are touchy",
+            "touching",
+            "perverted",
+            "pedophiles",
+            "instructors touch too much",
+            "they are too close"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "annoying",
+          "tier": "deepcut",
+          "aliases": [
+            "very annoying"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "character",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "clothing",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "high pay",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "food",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "they are strong",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q10",
+      "text": "Name something parents would criticize their children for having.",
+      "respondentCount": 85,
+      "answers": [
+        {
+          "answer": "drugs",
+          "tier": "schooler",
+          "aliases": [
+            "marijuana",
+            "drug",
+            "smoke",
+            "beer"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "bad habits",
+          "tier": "schooler",
+          "aliases": [
+            "sloth",
+            "spoiledness",
+            "badly bred",
+            "lie",
+            "weakness",
+            "rudeness",
+            "selfishness",
+            "sleep",
+            "video games"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "tattoos",
+          "tier": "schooler",
+          "aliases": [
+            "tattoo",
+            "long nails",
+            "clothes",
+            "style",
+            "piercing"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "money",
+          "tier": "schooler",
+          "aliases": [
+            "expensive car",
+            "phone",
+            "telephone",
+            "internet",
+            "more money",
+            "expensive phone"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "lack of time",
+          "tier": "schooler",
+          "aliases": [
+            "hungry",
+            "lack of food",
+            "annoyance",
+            "shout",
+            "responsibility",
+            "having energy",
+            "maintenance",
+            "doctor",
+            "change diapers"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "disorder",
+          "tier": "schooler",
+          "aliases": [
+            "misbehave",
+            "behavior",
+            "disobedient",
+            "disrespect",
+            "misbehavior",
+            "that is bad behavior"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "guns",
+          "tier": "rare",
+          "aliases": [
+            "gun",
+            "a firearm"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "gay friends",
+          "tier": "deepcut",
+          "aliases": [
+            "bad friends",
+            "partners",
+            "couples"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "their ways of thinking",
+          "tier": "deepcut",
+          "aliases": [
+            "divorce",
+            "children at an early age",
+            "gay"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "bad grades",
+          "tier": "deepcut",
+          "aliases": [
+            "bad performance in school",
+            "bad vocabulary"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "work",
+          "tier": "deepcut",
+          "aliases": [
+            "job"
+          ],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q11",
+      "text": "Name something people do with close friends that they wouldn't do with a stranger.",
+      "respondentCount": 97,
+      "answers": [
+        {
+          "answer": "play",
+          "tier": "plankton",
+          "aliases": [
+            "go to the movies",
+            "party",
+            "travel",
+            "hangout",
+            "walk",
+            "watch tv",
+            "watch movies",
+            "dance",
+            "go to friend's house",
+            "go for a walk",
+            "play xbox",
+            "go on trips",
+            "watch netflix",
+            "go to the shopping",
+            "go to the disco",
+            "watch movie",
+            "gamble",
+            "go to a party"
+          ],
+          "responseCount": 29
+        },
+        {
+          "answer": "tell secrets",
+          "tier": "schooler",
+          "aliases": [
+            "share secrets",
+            "have private conversations",
+            "talk about love",
+            "express your personal problems",
+            "vent their problems",
+            "talk about your relationships",
+            "tell your problems",
+            "intimacy of secrets"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "hug",
+          "tier": "schooler",
+          "aliases": [
+            "kiss",
+            "embrace",
+            "telling jokes",
+            "joke",
+            "hugs",
+            "tease",
+            "touch"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "drink",
+          "tier": "schooler",
+          "aliases": [
+            "diner",
+            "drink a lot",
+            "drink a beer",
+            "eat",
+            "drink beers",
+            "eat together"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "sleep together",
+          "tier": "rare",
+          "aliases": [
+            "sleep in the same room",
+            "speak freely"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "talk",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "laugh",
+          "tier": "rare",
+          "aliases": [
+            "cry",
+            "wear pajamas",
+            "fart"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "have sex",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "birthday",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "lend money",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "run",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q12",
+      "text": "Name something people might buy for a house that they would not buy for an apartment.",
+      "respondentCount": 87,
+      "answers": [
+        {
+          "answer": "pruner",
+          "tier": "plankton",
+          "aliases": [
+            "trees",
+            "plants",
+            "a tree",
+            "garden supplies",
+            "gardening tools",
+            "tree for yourself",
+            "garden",
+            "have a garden",
+            "a watering can for the garden",
+            "lawn mower"
+          ],
+          "responseCount": 19
+        },
+        {
+          "answer": "pool",
+          "tier": "plankton",
+          "aliases": [
+            "tank",
+            "water tank",
+            "a pool",
+            "tool"
+          ],
+          "responseCount": 19
+        },
+        {
+          "answer": "chimney",
+          "tier": "schooler",
+          "aliases": [
+            "furniture",
+            "carpet",
+            "chairs",
+            "doorbell",
+            "bed"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "car",
+          "tier": "schooler",
+          "aliases": [
+            "garage door",
+            "broom",
+            "garage things",
+            "a car for my garage",
+            "a garage door",
+            "garage"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "dog",
+          "tier": "schooler",
+          "aliases": [
+            "pets",
+            "pet",
+            "dog pound",
+            "kennel"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "piano",
+          "tier": "rare",
+          "aliases": [
+            "outdoor couches",
+            "bicycle",
+            "couch",
+            "a swing",
+            "trampoline",
+            "football goals"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "grill",
+          "tier": "deepcut",
+          "aliases": [
+            "barbecue grill",
+            "barbecue"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "courtyard",
+          "tier": "deepcut",
+          "aliases": [
+            "portal",
+            "land",
+            "roof"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "assurance",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q14",
+      "text": "Instead of going to college, name something a person might do after high school.",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "work",
+          "tier": "plankton",
+          "aliases": [
+            "to work",
+            "working",
+            "labor",
+            "get a job",
+            "take a job",
+            "woked",
+            "start working",
+            "to the job",
+            "job",
+            "jobs",
+            "work at a fast food restaurant",
+            "start to work"
+          ],
+          "responseCount": 68
+        },
+        {
+          "answer": "play soccer",
+          "tier": "schooler",
+          "aliases": [
+            "sport",
+            "sports",
+            "go to the movies",
+            "enjoy",
+            "drink alcohol",
+            "play"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "courses",
+          "tier": "rare",
+          "aliases": [
+            "summer course",
+            "online course",
+            "course"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "sleep",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "travel",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "study",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "serve your country",
+          "tier": "deepcut",
+          "aliases": [
+            "military"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "start a business",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q15",
+      "text": "Name something that people often remember for a long time, even when they get old.",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "first love",
+          "tier": "plankton",
+          "aliases": [
+            "first kiss",
+            "wedding",
+            "love",
+            "love of his life",
+            "the first person they fell in love",
+            "first time something happened",
+            "first time",
+            "lose virginity",
+            "one love",
+            "a kiss"
+          ],
+          "responseCount": 30
+        },
+        {
+          "answer": "parents",
+          "tier": "plankton",
+          "aliases": [
+            "friends",
+            "sons",
+            "mother",
+            "family members",
+            "when a son is born",
+            "family",
+            "pets",
+            "wife",
+            "relations",
+            "grandmother"
+          ],
+          "responseCount": 20
+        },
+        {
+          "answer": "name",
+          "tier": "schooler",
+          "aliases": [
+            "age",
+            "names",
+            "your age",
+            "name of family"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "childhood",
+          "tier": "schooler",
+          "aliases": [
+            "best childhood moments",
+            "memories of childness",
+            "children trauma"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "birthday",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "travel",
+          "tier": "rare",
+          "aliases": [
+            "happy moment",
+            "travels",
+            "happy moments"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "bad experiences",
+          "tier": "deepcut",
+          "aliases": [
+            "accidents"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "youth",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "achievements",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "graduation day",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "anniversaries",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "heat",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q18",
+      "text": "Name something that happens in real life but never makes the news.",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "when someone gets hurt",
+          "tier": "plankton",
+          "aliases": [
+            "corruption",
+            "animal abuse",
+            "violence",
+            "neighbor fights",
+            "amusement park accidents",
+            "dog fights",
+            "verbal abuse",
+            "war",
+            "masacre",
+            "fight",
+            "human traffic",
+            "choked person with food",
+            "violations",
+            "experiences of the most unfortunate",
+            "abusing children",
+            "drug addicts",
+            "death of a dog",
+            "thefts",
+            "car crash",
+            "prostitution",
+            "assaults",
+            "cheating",
+            "deaths",
+            "poor",
+            "scams",
+            "burglaries",
+            "family quarrels",
+            "the death of a pet",
+            "los muertos",
+            "abuse",
+            "diseases",
+            "problems",
+            "government corruption",
+            "murders",
+            "drunkenness",
+            "protest",
+            "mass animal deaths",
+            "police brutality",
+            "to die",
+            "sexual harassment",
+            "massacres",
+            "drugs",
+            "probably, some deaths",
+            "abortions"
+          ],
+          "responseCount": 49
+        },
+        {
+          "answer": "work",
+          "tier": "plankton",
+          "aliases": [
+            "go to the bathroom",
+            "drink water",
+            "eating",
+            "gardening",
+            "sun",
+            "a person breathing",
+            "buy food",
+            "birthday party",
+            "childhood of children",
+            "children participating in school plays",
+            "sleeping people",
+            "social events",
+            "fallen tree",
+            "sleep",
+            "education"
+          ],
+          "responseCount": 20
+        },
+        {
+          "answer": "everyone is happy",
+          "tier": "rare",
+          "aliases": [
+            "awards",
+            "someone helping another person",
+            "people fall in love with dogs",
+            "people with different opinions being kind",
+            "my success",
+            "find money in the street",
+            "people doing good things",
+            "miracles"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "sex",
+          "tier": "rare",
+          "aliases": [
+            "groupsex",
+            "marriage",
+            "sexual intercourse",
+            "sexual act",
+            "lose virginity"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "amazon scam",
+          "tier": "deepcut",
+          "aliases": [
+            "a child took a tooth",
+            "a baby crying",
+            "stubbing your toe"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "aliens",
+          "tier": "deepcut",
+          "aliases": [
+            "exorcisms",
+            "ghosts"
+          ],
+          "responseCount": 3
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q19",
+      "text": "Name something specific that gets jumped.",
+      "respondentCount": 89,
+      "answers": [
+        {
+          "answer": "kangaroo",
+          "tier": "plankton",
+          "aliases": [
+            "kangaroos"
+          ],
+          "responseCount": 30
+        },
+        {
+          "answer": "frog",
+          "tier": "schooler",
+          "aliases": [
+            "toads",
+            "a toad",
+            "toad",
+            "frogs"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "rabbit",
+          "tier": "schooler",
+          "aliases": [
+            "bunny"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "grasshopper",
+          "tier": "rare",
+          "aliases": [
+            "cricket",
+            "fleas",
+            "ticks",
+            "flea"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "fence",
+          "tier": "rare",
+          "aliases": [
+            "wall",
+            "a fence",
+            "fences",
+            "doors"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "trampoline",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "basketball",
+          "tier": "deepcut",
+          "aliases": [
+            "a basketball",
+            "a basketball player"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "car battery",
+          "tier": "deepcut",
+          "aliases": [
+            "car engine"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "beds",
+          "tier": "deepcut",
+          "aliases": [
+            "chair"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "jumper",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "dog",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "human",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "rope",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q20",
+      "text": "Name something at the store you would find on the same aisle as cereal.",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "cookies",
+          "tier": "plankton",
+          "aliases": [
+            "candy",
+            "cookes",
+            "galletas"
+          ],
+          "responseCount": 39
+        },
+        {
+          "answer": "milk",
+          "tier": "plankton",
+          "aliases": [
+            "milk powder"
+          ],
+          "responseCount": 26
+        },
+        {
+          "answer": "oats",
+          "tier": "schooler",
+          "aliases": [
+            "oatmeal",
+            "grains",
+            "oat"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "bread",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "nuts",
+          "tier": "deepcut",
+          "aliases": [
+            "seeds"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "chocolate",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "nutritional bars",
+          "tier": "deepcut",
+          "aliases": [
+            "protein bars"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "spoons",
+          "tier": "deepcut",
+          "aliases": [
+            "signs"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "doritos",
+          "tier": "deepcut",
+          "aliases": [
+            "snack"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "deodorant",
+          "tier": "deepcut",
+          "aliases": [
+            "toothpaste"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "mayonnaise",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "salad",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q21",
+      "text": "Name something you need to make a pizza.",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "cheese",
+          "tier": "plankton",
+          "aliases": [
+            "cheddar",
+            "chess"
+          ],
+          "responseCount": 47
+        },
+        {
+          "answer": "flour",
+          "tier": "plankton",
+          "aliases": [
+            "dough",
+            "wheat flour"
+          ],
+          "responseCount": 32
+        },
+        {
+          "answer": "tomatoes",
+          "tier": "schooler",
+          "aliases": [
+            "salsa",
+            "tomato",
+            "tomato sauce",
+            "sauce"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "pepperoni",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "butter",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "ham",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "pasta",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "yeast",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q23",
+      "text": "Name a word you hear almost every coach say at a high school football game.",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "go",
+          "tier": "plankton",
+          "aliases": [
+            "attack",
+            "activate",
+            "force",
+            "advance",
+            "cheer up",
+            "go ahead"
+          ],
+          "responseCount": 29
+        },
+        {
+          "answer": "run",
+          "tier": "plankton",
+          "aliases": [
+            "to win",
+            "hurry",
+            "quick",
+            "more energy",
+            "to run",
+            "to play",
+            "faster!"
+          ],
+          "responseCount": 26
+        },
+        {
+          "answer": "let's go",
+          "tier": "schooler",
+          "aliases": [
+            "you can do it",
+            "let's go team",
+            "go team",
+            "we will win",
+            "good game",
+            "we did well, come on",
+            "good job",
+            "let's go guys"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "come on",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "defense",
+          "tier": "rare",
+          "aliases": [
+            "defending",
+            "defender"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "outside",
+          "tier": "rare",
+          "aliases": [
+            "pass the ball",
+            "pass it",
+            "kick",
+            "mas fuerte"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "touchdown",
+          "tier": "deepcut",
+          "aliases": [
+            "nice bro"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "fault",
+          "tier": "deepcut",
+          "aliases": [
+            "referee"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "goal",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q25",
+      "text": "Name a reason why a person might prefer to own a cat over a dog.",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "they don't bark",
+          "tier": "plankton",
+          "aliases": [
+            "quiet",
+            "barking",
+            "they are more quiet",
+            "dogs are friendly",
+            "more calm",
+            "tranquility",
+            "they are calmer",
+            "dogs have too much energy",
+            "less noisy",
+            "more quiet",
+            "noise",
+            "more order",
+            "they're quiet",
+            "reduce stress"
+          ],
+          "responseCount": 22
+        },
+        {
+          "answer": "clean",
+          "tier": "schooler",
+          "aliases": [
+            "because cats are less messy",
+            "they can bathe alone",
+            "cat doesn't piss everywhere",
+            "they bury their poop",
+            "they are more neat",
+            "they don't need take a shower",
+            "they are cleaner",
+            "neat",
+            "bath"
+          ],
+          "responseCount": 17
+        },
+        {
+          "answer": "size",
+          "tier": "schooler",
+          "aliases": [
+            "small",
+            "the size",
+            "their smaller",
+            "size men",
+            "the are smaller",
+            "for its size",
+            "smaller"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "they're adorable",
+          "tier": "rare",
+          "aliases": [
+            "meow",
+            "fluffiness",
+            "love",
+            "empathy",
+            "cats are cute",
+            "cute",
+            "the cats are cuter",
+            "her fur"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "allergies",
+          "tier": "rare",
+          "aliases": [
+            "affected"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "mice",
+          "tier": "rare",
+          "aliases": [
+            "they eat mice",
+            "cats are not friendly",
+            "cats are more disastrous",
+            "cats hunt mice",
+            "to eat mice"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "freedom",
+          "tier": "deepcut",
+          "aliases": [
+            "they are more independent",
+            "independent",
+            "they are more independence"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "you don't have to take them out for a walk",
+          "tier": "deepcut",
+          "aliases": [
+            "don't have to take it outside to use the bathroom",
+            "don't need to be taken for a walk"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "they are clever",
+          "tier": "deepcut",
+          "aliases": [
+            "superior intelligence",
+            "attention"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "food",
+          "tier": "deepcut",
+          "aliases": [
+            "eat little"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "loyalty",
+          "tier": "deepcut",
+          "aliases": [
+            "partner"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "good conduct",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "gusto personal",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "good smell",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q27",
+      "text": "Name something people do while getting checked by their dentist.",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "open mouth",
+          "tier": "plankton",
+          "aliases": [
+            "open their mouth",
+            "spit",
+            "move",
+            "open the mouth",
+            "move feet"
+          ],
+          "responseCount": 23
+        },
+        {
+          "answer": "close the eyes",
+          "tier": "plankton",
+          "aliases": [
+            "sleep",
+            "breathe",
+            "close eyes",
+            "rest well",
+            "laying down",
+            "rest",
+            "blink",
+            "smile",
+            "stay calm",
+            "close his eyes",
+            "relax",
+            "he sleeps"
+          ],
+          "responseCount": 21
+        },
+        {
+          "answer": "think",
+          "tier": "schooler",
+          "aliases": [
+            "read",
+            "pray",
+            "thinking and close eyes"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "talk",
+          "tier": "schooler",
+          "aliases": [
+            "to complain",
+            "talking about their life",
+            "chatting"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "get nervous",
+          "tier": "rare",
+          "aliases": [
+            "cry about it",
+            "cry",
+            "pain",
+            "yell",
+            "scream",
+            "be afraid",
+            "worried"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "cell phone",
+          "tier": "rare",
+          "aliases": [
+            "check phone",
+            "check the cell phone",
+            "use their phone",
+            "check mentions on social medias",
+            "use the phone"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "wait",
+          "tier": "deepcut",
+          "aliases": [
+            "seated",
+            "get bored"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "watch tv",
+          "tier": "deepcut",
+          "aliases": [
+            "look at the lamp",
+            "see the ceiling"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "ahhhh",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q30",
+      "text": "Name a reason why someone might have to pull off to the side of the road while driving.",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "car breakdown",
+          "tier": "plankton",
+          "aliases": [
+            "car failure",
+            "flat tire",
+            "cars",
+            "for a tire",
+            "engine shuts down",
+            "rims",
+            "check the engine",
+            "to check the wheels",
+            "lose tire",
+            "the tire deflates",
+            "car noises",
+            "car overheating",
+            "broken light",
+            "tire explode",
+            "don't have the wheels",
+            "engine overheating",
+            "fault",
+            "damaged rubber",
+            "spike rim",
+            "rubber prick",
+            "spiky rubber",
+            "wheel",
+            "tire"
+          ],
+          "responseCount": 28
+        },
+        {
+          "answer": "talking on phone",
+          "tier": "schooler",
+          "aliases": [
+            "answer a call",
+            "phone",
+            "a call",
+            "answer call",
+            "cell phone",
+            "make a call",
+            "call",
+            "to take a call",
+            "to make a call",
+            "speech",
+            "phone call"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "accident",
+          "tier": "schooler",
+          "aliases": [
+            "car accident",
+            "accidents"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "to pee",
+          "tier": "schooler",
+          "aliases": [
+            "needs",
+            "want to urinate",
+            "go to the bathroom",
+            "to take a pis",
+            "to urinate",
+            "pee",
+            "get down to pee"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "police",
+          "tier": "rare",
+          "aliases": [
+            "speeding",
+            "when the cops order to stop"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "for an emergency",
+          "tier": "deepcut",
+          "aliases": [
+            "an emergency",
+            "when an ambulance passes"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "there is a cow on the road",
+          "tier": "deepcut",
+          "aliases": [
+            "peaton",
+            "deer"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "fall sleep",
+          "tier": "deepcut",
+          "aliases": [
+            "wanting to sleep",
+            "feeling sleepy"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "drunk",
+          "tier": "deepcut",
+          "aliases": [
+            "drunk driving"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "help",
+          "tier": "deepcut",
+          "aliases": [
+            "para ayudar"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "kids",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "read a map",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "to eat",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "forget something",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "gasoline",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "to shit",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "traffic",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "for a traffic light",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "want to vomit",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q31",
+      "text": "Besides birds, name a pet people keep in an cage.",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "hamsters",
+          "tier": "plankton",
+          "aliases": [
+            "hámster",
+            "hanters"
+          ],
+          "responseCount": 40
+        },
+        {
+          "answer": "monkey",
+          "tier": "schooler",
+          "aliases": [
+            "monkeys"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "rabbit",
+          "tier": "schooler",
+          "aliases": [
+            "rabbits",
+            "bunnies"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "snake",
+          "tier": "schooler",
+          "aliases": [
+            "lizards",
+            "snakes",
+            "turtle",
+            "lizars",
+            "serpent",
+            "lizard"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "parrot",
+          "tier": "rare",
+          "aliases": [
+            "turkeys",
+            "parrots"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "mouse",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "lion",
+          "tier": "deepcut",
+          "aliases": [
+            "lions",
+            "lyon",
+            "tiger"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "dog",
+          "tier": "deepcut",
+          "aliases": [
+            "dogs",
+            "a puppie"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "rat",
+          "tier": "deepcut",
+          "aliases": [
+            "rodent"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "chicken",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q32",
+      "text": "Name a reason why a child may not want to be friends with another child.",
+      "respondentCount": 85,
+      "answers": [
+        {
+          "answer": "bullying",
+          "tier": "plankton",
+          "aliases": [
+            "fear",
+            "rude",
+            "racism",
+            "did something bad to him",
+            "scared",
+            "because they fought",
+            "tease the child",
+            "rudeness",
+            "because it treats evil",
+            "the other boy hits him",
+            "bad boy",
+            "because he is a bad person",
+            "they're selfish",
+            "does not lend toys",
+            "rejection",
+            "selfishness",
+            "unfriendly",
+            "he fights a lot with him",
+            "because fight",
+            "they're a bully",
+            "the other kid is very rude",
+            "bad character",
+            "selfish",
+            "won't share toys",
+            "abuse",
+            "hit",
+            "buying"
+          ],
+          "responseCount": 42
+        },
+        {
+          "answer": "age",
+          "tier": "schooler",
+          "aliases": [
+            "by ugly",
+            "not common hobbies",
+            "color",
+            "race",
+            "skin color",
+            "why is not neat",
+            "for being black",
+            "dirty",
+            "because he is ugly",
+            "smells bad",
+            "age difference"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "hate",
+          "tier": "rare",
+          "aliases": [
+            "they don't like each other",
+            "he don't like him",
+            "dislikes",
+            "he doesn't like him",
+            "discomfort",
+            "does not like"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "shyness",
+          "tier": "rare",
+          "aliases": [
+            "shy",
+            "shame"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "fight",
+          "tier": "rare",
+          "aliases": [
+            "fights"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "envy",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "social status",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "the sex of the children",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "he doesn't want to play with him",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q35",
+      "text": "Name a job which has a lot of power and influence which is not part of the government.",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "ceo",
+          "tier": "plankton",
+          "aliases": [
+            "entrepreneur",
+            "pdvsa",
+            "merchant",
+            "business owner",
+            "president of microsoft",
+            "own a company",
+            "oil tycoon",
+            "businessman",
+            "ceo of a company",
+            "business administration",
+            "ceo of a big company",
+            "ceo of apple",
+            "company director",
+            "ceo of facebook",
+            "ceo of a major corporation",
+            "chief executive officer"
+          ],
+          "responseCount": 24
+        },
+        {
+          "answer": "attorney",
+          "tier": "schooler",
+          "aliases": [
+            "judge",
+            "lawyer",
+            "law"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "actor",
+          "tier": "schooler",
+          "aliases": [
+            "influencer",
+            "advisors",
+            "instagrammer",
+            "advocacy",
+            "marketing",
+            "celebrity",
+            "facebook",
+            "be youtuber"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "police",
+          "tier": "schooler",
+          "aliases": [
+            "cop",
+            "policeman",
+            "sheriff",
+            "firemen",
+            "military",
+            "fbi"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "doctor",
+          "tier": "rare",
+          "aliases": [
+            "caretaker",
+            "doctors"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "engineer",
+          "tier": "rare",
+          "aliases": [
+            "construction work",
+            "work on the internet",
+            "mining",
+            "taskman"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "accountant",
+          "tier": "rare",
+          "aliases": [
+            "manager",
+            "general manager"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "pope",
+          "tier": "deepcut",
+          "aliases": [
+            "church"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "teacher",
+          "tier": "deepcut",
+          "aliases": [
+            "nasa",
+            "director of college"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "musician",
+          "tier": "deepcut",
+          "aliases": [
+            "artist"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "broker",
+          "tier": "deepcut",
+          "aliases": [
+            "bank"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "airport manager",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "athlete",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "contractor",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "drug traffic",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "journalism",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q37",
+      "text": "Name something that would cause you to stop speaking to your best friend.",
+      "respondentCount": 91,
+      "answers": [
+        {
+          "answer": "treason",
+          "tier": "plankton",
+          "aliases": [
+            "betrayal",
+            "lies",
+            "lie to him",
+            "lying",
+            "betrayed",
+            "infidelity with my girlfriend",
+            "lie",
+            "let me fail as friends",
+            "lie to me",
+            "speak badly about me",
+            "infidelity",
+            "jealousy",
+            "traitor",
+            "fool me",
+            "liar",
+            "cheating",
+            "cheating with your spouse",
+            "dishonesty",
+            "change of attitude",
+            "treachery",
+            "not telling the truth",
+            "trust"
+          ],
+          "responseCount": 43
+        },
+        {
+          "answer": "fight",
+          "tier": "plankton",
+          "aliases": [
+            "the insults",
+            "a party",
+            "a fight",
+            "fights",
+            "frighten",
+            "rencor",
+            "critica",
+            "a discussion",
+            "problems",
+            "problem",
+            "a goal",
+            "conflict",
+            "violence"
+          ],
+          "responseCount": 20
+        },
+        {
+          "answer": "envy",
+          "tier": "schooler",
+          "aliases": [
+            "hypocrisy",
+            "shit face",
+            "to get a fag",
+            "confidence",
+            "fag",
+            "nigga",
+            "homophobia",
+            "ignoring",
+            "talk"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "gossip",
+          "tier": "rare",
+          "aliases": [
+            "girls",
+            "the brides",
+            "ex",
+            "couples",
+            "girlfriend",
+            "ex girlfriend"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "debt",
+          "tier": "deepcut",
+          "aliases": [
+            "money"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "an emergency",
+          "tier": "deepcut",
+          "aliases": [
+            "remoteness",
+            "shooter",
+            "job"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "belch",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q38",
+      "text": "Name something people buy that lasts a long time.",
+      "respondentCount": 97,
+      "answers": [
+        {
+          "answer": "phone",
+          "tier": "plankton",
+          "aliases": [
+            "computer",
+            "batteries",
+            "watch",
+            "tv",
+            "televisor",
+            "television",
+            "pc",
+            "cell phone",
+            "phones",
+            "battery",
+            "console of video games"
+          ],
+          "responseCount": 20
+        },
+        {
+          "answer": "house",
+          "tier": "schooler",
+          "aliases": [
+            "a house",
+            "houses"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "food",
+          "tier": "schooler",
+          "aliases": [
+            "food dishes",
+            "flavoring",
+            "candy",
+            "eat",
+            "sausages",
+            "wine",
+            "water",
+            "long lasting milk"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "car",
+          "tier": "rare",
+          "aliases": [
+            "cars",
+            "old car",
+            "a car"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "clothes",
+          "tier": "rare",
+          "aliases": [
+            "shoes",
+            "jackets",
+            "clothing"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "fridge",
+          "tier": "rare",
+          "aliases": [
+            "refrigerator",
+            "washing machine"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "kitchen",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "shampoo",
+          "tier": "rare",
+          "aliases": [
+            "soap",
+            "tooth brusher",
+            "toothpaste"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "bed",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "broom",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "anvil",
+          "tier": "deepcut",
+          "aliases": [
+            "hammer"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "dog",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "ball",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "bicycle",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "christmas tree",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "dishes",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "pool",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q39",
+      "text": "Name an activity that's often depicted in movies though people seldom do it in real life.",
+      "respondentCount": 87,
+      "answers": [
+        {
+          "answer": "murder",
+          "tier": "plankton",
+          "aliases": [
+            "kill",
+            "murders",
+            "kill the black guy",
+            "shoot",
+            "detective",
+            "assassinations",
+            "shooting",
+            "police chase",
+            "mass murders",
+            "bank robberies",
+            "to kill",
+            "spy"
+          ],
+          "responseCount": 18
+        },
+        {
+          "answer": "skydiving",
+          "tier": "schooler",
+          "aliases": [
+            "fly",
+            "flying cars",
+            "fly through the skies and fall without a scratch",
+            "go to space",
+            "fly over the rainbow",
+            "parachuting"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "fight",
+          "tier": "schooler",
+          "aliases": [
+            "fights",
+            "flight",
+            "action",
+            "combat"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "have casual sex with a stranger",
+          "tier": "schooler",
+          "aliases": [
+            "fall in love at first sight",
+            "acrobatics",
+            "fall in love in short time",
+            "someone be saved at the right time",
+            "drama",
+            "sleep with makeup",
+            "faint",
+            "go to cinema every day",
+            "travel the world"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "run",
+          "tier": "rare",
+          "aliases": [
+            "golf",
+            "skating",
+            "to run",
+            "surf",
+            "jogging",
+            "rollerblading",
+            "work out"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "sing",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "travel",
+          "tier": "rare",
+          "aliases": [
+            "sex",
+            "buy a dog",
+            "picnic"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "kiss in slow motion",
+          "tier": "rare",
+          "aliases": [
+            "ghost hunt",
+            "looking for the ghost in their house",
+            "alien",
+            "superpowers"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "walk alone in the dark",
+          "tier": "deepcut",
+          "aliases": [
+            "jump on a moving train",
+            "race driver",
+            "race"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "apologize",
+          "tier": "deepcut",
+          "aliases": [
+            "forgive"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "pranks",
+          "tier": "deepcut",
+          "aliases": [
+            "lie"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "sacrifice",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q40",
+      "text": "Name something scary that people are no longer scared of when they get older.",
+      "respondentCount": 93,
+      "answers": [
+        {
+          "answer": "darkness",
+          "tier": "plankton",
+          "aliases": [
+            "dark",
+            "shadow"
+          ],
+          "responseCount": 26
+        },
+        {
+          "answer": "ghosts",
+          "tier": "schooler",
+          "aliases": [
+            "ghost",
+            "ghost in the closet",
+            "the ghosts"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "death",
+          "tier": "schooler",
+          "aliases": [
+            "dead",
+            "to the dead",
+            "die alone",
+            "to die"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "clowns",
+          "tier": "rare",
+          "aliases": [
+            "clown",
+            "the clowns"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "monsters",
+          "tier": "rare",
+          "aliases": [
+            "monsters in the closet",
+            "monster",
+            "closet monster"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "boogeyman",
+          "tier": "rare",
+          "aliases": [
+            "the boogeyman"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "spiders",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "animals",
+          "tier": "deepcut",
+          "aliases": [
+            "dogs"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "films",
+          "tier": "deepcut",
+          "aliases": [
+            "movies"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "doctor",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "oldness",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "lightning",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "live alone",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "police",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "raising kids",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q42",
+      "text": "Name something that would make someone change their return flight.",
+      "respondentCount": 91,
+      "answers": [
+        {
+          "answer": "emergency",
+          "tier": "plankton",
+          "aliases": [
+            "family",
+            "love",
+            "an emergency",
+            "girlfriend",
+            "urgency",
+            "a person",
+            "the death of a relative",
+            "a message from someone important",
+            "family disease",
+            "death of a family member",
+            "felt in love",
+            "miss someone",
+            "he lost a family member",
+            "family death",
+            "family emergency",
+            "birth of a son",
+            "family problem",
+            "his poor little angel stays",
+            "a love",
+            "unexpected",
+            "loss of a relative"
+          ],
+          "responseCount": 33
+        },
+        {
+          "answer": "weather",
+          "tier": "plankton",
+          "aliases": [
+            "storm",
+            "bad weather",
+            "blizzard",
+            "calamity",
+            "harsh weather",
+            "snow storm",
+            "hurricanes"
+          ],
+          "responseCount": 29
+        },
+        {
+          "answer": "disease",
+          "tier": "rare",
+          "aliases": [
+            "cold",
+            "get sick",
+            "sickness"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "forget something",
+          "tier": "rare",
+          "aliases": [
+            "forget the passport",
+            "forget your phone",
+            "time"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "lag",
+          "tier": "rare",
+          "aliases": [
+            "delay",
+            "the hour of arrival",
+            "repentance",
+            "bad service"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "work",
+          "tier": "rare",
+          "aliases": [
+            "found job",
+            "impromptu work meeting",
+            "have to do another thing"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "lack of money",
+          "tier": "deepcut",
+          "aliases": [
+            "lost money",
+            "cheaper seats"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "bad news",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q43",
+      "text": "Name something a delivery person might see in someone's yard that would prevent them from delivering a package.",
+      "respondentCount": 93,
+      "answers": [
+        {
+          "answer": "dog",
+          "tier": "plankton",
+          "aliases": [
+            "dogs",
+            "a dog",
+            "rabid dog",
+            "a big dog",
+            "a bad dog",
+            "mad dog",
+            "one dog",
+            "big and angry dogs",
+            "angry dog",
+            "furious dog",
+            "a danger dog"
+          ],
+          "responseCount": 61
+        },
+        {
+          "answer": "a dead body",
+          "tier": "rare",
+          "aliases": [
+            "a murder",
+            "dead person",
+            "a dead"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "long grass",
+          "tier": "deepcut",
+          "aliases": [
+            "bag grass",
+            "a cave",
+            "tree"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "snake",
+          "tier": "deepcut",
+          "aliases": [
+            "wild animal",
+            "fish"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "don't delivery",
+          "tier": "deepcut",
+          "aliases": [
+            "closed",
+            "closed bars"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "naked people",
+          "tier": "deepcut",
+          "aliases": [
+            "nudes",
+            "sons"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "guns",
+          "tier": "deepcut",
+          "aliases": [
+            "gun"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "dog poop",
+          "tier": "deepcut",
+          "aliases": [
+            "excrement"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "traffic",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "the bottles",
+          "tier": "deepcut",
+          "aliases": [
+            "trash"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "bicycle",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "broom",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "the clothes",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "toys",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "water sprinklers",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q44",
+      "text": "Tell me something a poor person might have which is smaller than most peoples.",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "house",
+          "tier": "plankton",
+          "aliases": [
+            "home",
+            "room",
+            "a house"
+          ],
+          "responseCount": 23
+        },
+        {
+          "answer": "money",
+          "tier": "plankton",
+          "aliases": [
+            "bank account",
+            "250 million",
+            "coins",
+            "coin",
+            "wallet",
+            "cash",
+            "money in the bank",
+            "gold"
+          ],
+          "responseCount": 20
+        },
+        {
+          "answer": "food",
+          "tier": "rare",
+          "aliases": [
+            "stomach",
+            "nutrition",
+            "their stomach"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "love",
+          "tier": "rare",
+          "aliases": [
+            "poor mind",
+            "hope",
+            "self esteem",
+            "problems",
+            "sentiments"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "humility",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "dog",
+          "tier": "rare",
+          "aliases": [
+            "a cat",
+            "cat"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "shoes",
+          "tier": "rare",
+          "aliases": [
+            "pants",
+            "shoe",
+            "clothing"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "chair",
+          "tier": "deepcut",
+          "aliases": [
+            "bed"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "tv",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "a car",
+          "tier": "deepcut",
+          "aliases": [
+            "car"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "ball",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "book",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "cellphones",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "cigarette",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "bracelet",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q45",
+      "text": "Name something in your life that could cause you to lose weight.",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "exercise",
+          "tier": "plankton",
+          "aliases": [
+            "sport",
+            "gym",
+            "training",
+            "sports.",
+            "run",
+            "walk",
+            "ride the bicycle",
+            "to run",
+            "physical exercise",
+            "basketball",
+            "treadmill"
+          ],
+          "responseCount": 35
+        },
+        {
+          "answer": "diet",
+          "tier": "plankton",
+          "aliases": [
+            "vegetables",
+            "hungry",
+            "stop eating",
+            "lemons",
+            "not to eat",
+            "have no time to lunch",
+            "lettuce",
+            "food",
+            "stop eating sugar"
+          ],
+          "responseCount": 30
+        },
+        {
+          "answer": "depression",
+          "tier": "schooler",
+          "aliases": [
+            "sadness",
+            "death of relative",
+            "disappointments",
+            "losing someone close"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "illness",
+          "tier": "rare",
+          "aliases": [
+            "disease",
+            "tenia"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "amino acids",
+          "tier": "deepcut",
+          "aliases": [
+            "herbalife",
+            "drugs",
+            "fiber"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "stress",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "sex",
+          "tier": "deepcut",
+          "aliases": [
+            "relationship"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "health",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q46",
+      "text": "Name a reason why you might give a waiter a good tip.",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "good service",
+          "tier": "plankton",
+          "aliases": [
+            "great service",
+            "service",
+            "excellent service",
+            "for good service",
+            "work",
+            "very good service",
+            "getting better",
+            "good services"
+          ],
+          "responseCount": 36
+        },
+        {
+          "answer": "good attention",
+          "tier": "plankton",
+          "aliases": [
+            "be attentive to your customers",
+            "attention.",
+            "great attention",
+            "buena atencion",
+            "for being attentive and kind",
+            "attention service"
+          ],
+          "responseCount": 29
+        },
+        {
+          "answer": "good conduct",
+          "tier": "rare",
+          "aliases": [
+            "he is a good person",
+            "it was kind to me",
+            "good person",
+            "nice",
+            "kind person",
+            "kindness",
+            "if they are kind to me",
+            "good manners"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "amiability",
+          "tier": "rare",
+          "aliases": [
+            "friendly",
+            "smile",
+            "friendliness",
+            "family"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "fast service",
+          "tier": "rare",
+          "aliases": [
+            "speed",
+            "efficient"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "beauty",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "courtesy",
+          "tier": "deepcut",
+          "aliases": [
+            "because they lives basically of waiter"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "good deal",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "good treat",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "being kind",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "suggestion",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q47",
+      "text": "Name something that you might break on purpose.",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "glass",
+          "tier": "plankton",
+          "aliases": [
+            "bottle",
+            "a glass",
+            "a dish",
+            "plate",
+            "emergency glass",
+            "a plate",
+            "crockery",
+            "wooden chopsticks",
+            "cup",
+            "a cup",
+            "glass plate"
+          ],
+          "responseCount": 40
+        },
+        {
+          "answer": "paper",
+          "tier": "rare",
+          "aliases": [
+            "envelope",
+            "paper sheet",
+            "a letter"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "eggs",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "pencil",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "vase",
+          "tier": "rare",
+          "aliases": [
+            "flower vase",
+            "jars"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "cookie",
+          "tier": "rare",
+          "aliases": [
+            "spaghetti"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "mirror",
+          "tier": "deepcut",
+          "aliases": [
+            "a mirror"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "phone",
+          "tier": "deepcut",
+          "aliases": [
+            "cell phone"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "balloon",
+          "tier": "deepcut",
+          "aliases": [
+            "a balloon"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "ice",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "a packing",
+          "tier": "deepcut",
+          "aliases": [
+            "a box"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "seal on a bottle",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "chair",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "guitar",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "heart",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "a dislocated finger",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "an old lamp",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "window",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q49",
+      "text": "Name a place where you might have a long conversation with someone who works there.",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "bar",
+          "tier": "plankton",
+          "aliases": [
+            "restaurant",
+            "cafeteria",
+            "pub",
+            "mcdonalds",
+            "cafe",
+            "kfc",
+            "coffee",
+            "nightclub",
+            "coffee shop",
+            "dining room",
+            "in a bar",
+            "a bar",
+            "cafes",
+            "mcdonald",
+            "in the disco"
+          ],
+          "responseCount": 31
+        },
+        {
+          "answer": "hospital",
+          "tier": "schooler",
+          "aliases": [
+            "psychologist",
+            "therapist",
+            "psychiatric hospital",
+            "doctor office",
+            "counselor"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "bank",
+          "tier": "schooler",
+          "aliases": [
+            "the bank",
+            "a bank"
+          ],
+          "responseCount": 12
+        },
+        {
+          "answer": "park",
+          "tier": "schooler",
+          "aliases": [
+            "garden",
+            "forest",
+            "square",
+            "amusement park",
+            "beach"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "office",
+          "tier": "rare",
+          "aliases": [
+            "insurance companies",
+            "nasa",
+            "the office",
+            "human resources",
+            "google"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "cloth store",
+          "tier": "rare",
+          "aliases": [
+            "clothing store",
+            "mall",
+            "store",
+            "center mall",
+            "supermarket",
+            "walmart"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "cine",
+          "tier": "deepcut",
+          "aliases": [
+            "theater",
+            "movie theater"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "barbershop",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "car dealership",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "church",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "fire station",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "government agencies",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "library",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "a mechanical workshop",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "rest room",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const base=process.argv[2]||'http://localhost:3051';
 const output=process.argv[3]||'output/playwright/audit';
 await mkdir(output,{recursive:true});
-const browser=await chromium.launch({headless:true,channel:'chrome'});
+const browser=await chromium.launch({headless:true,...(process.env.BROWSER_PATH?{executablePath:process.env.BROWSER_PATH}:{channel:'chrome'})});
 const errors=[],report=[];
 try{
   const context=await browser.newContext({viewport:{width:1440,height:1000},permissions:['clipboard-read','clipboard-write']});
@@ -43,11 +43,40 @@ try{
   await page.locator('#copy-result').click();assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes('OpenKrillion'));
   await page.reload();await page.waitForFunction(()=>JSON.parse(window.render_game_to_text()).phase==='done');assert.equal(JSON.parse(await page.evaluate(()=>window.render_game_to_text())).score,state.score);report.push({desktop:'pass',game:state});
   const mobile=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:1,colorScheme:'light'});const mp=await mobile.newPage();mp.on('pageerror',e=>errors.push(e.message));
-  await mp.goto(base+'/?test=1&lang=zh');await mp.waitForFunction(()=>window.render_game_to_text);await mp.evaluate(()=>document.fonts.ready);await mp.waitForFunction(()=>/DIVE #/.test(document.getElementById('day-number').textContent));await mp.screenshot({path:output+'/mobile-home.png'});
+  await mp.goto(base+'/?test=1&lang=zh');await mp.waitForFunction(()=>window.render_game_to_text);await mp.evaluate(()=>document.fonts.ready);await mp.waitForFunction(()=>/简体中文/.test(document.getElementById('day-number').textContent));await mp.screenshot({path:output+'/mobile-home.png'});
   assert.equal(await mp.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await mp.locator('#guide-link').click();const chinese=await mp.locator('.ai-links a').evaluateAll(as=>as.map(a=>new URL(a.href).searchParams.get('q')));assert.ok(chinese.every(q=>q.includes('用中文回答')));await mp.screenshot({path:output+'/mobile-guide.png'});await mp.locator('#close-guide').click();
   await mp.locator(local?'#start-btn':'#practice-btn').click({force:true});await mp.waitForFunction(()=>JSON.parse(window.render_game_to_text()).phase==='preview');if(local)await mp.evaluate(()=>window.advanceTime(3100));else await mp.waitForTimeout(3200);await mp.waitForFunction(()=>JSON.parse(window.render_game_to_text()).phase==='answering');await mp.waitForTimeout(700);await mp.screenshot({path:output+'/mobile-answer.png'});
   await mp.setViewportSize({width:390,height:480});await mp.waitForTimeout(450);await mp.screenshot({path:output+'/mobile-keyboard-height.png'});const dock=await mp.locator('#answer-form').boundingBox();assert.ok(dock.y+dock.height<=480);assert.ok(dock.y>=0);const prompt=await mp.locator('#prompt-card').boundingBox();const hud=await mp.locator('.hud').boundingBox();assert.ok(prompt.y>=hud.y+hud.height+15,'short viewport keeps prompt below the HUD');assert.ok(prompt.y+prompt.height<dock.y-15,'short viewport keeps prompt above input');
-  report.push({mobile:'pass',chinesePrompts:'pass',keyboardHeight:'pass'});
+  await mp.setViewportSize({width:390,height:844});
+  const chineseAnswers=['馬鈴薯泥','獅子','乔丹','Ｗ','公交车站','意大利','复联'];
+  for(const [i,answer] of chineseAnswers.entries()){
+    if(i>0){
+      await mp.locator('#next-btn').click();
+      await mp.waitForFunction(()=>document.body.dataset.phase==='preview');
+      if(local)await mp.evaluate(()=>window.advanceTime(3100));
+      await mp.waitForFunction(()=>document.body.dataset.phase==='answering');
+    }
+    await mp.locator('#answer').fill(answer);
+    if(i===0){
+      await mp.locator('#answer').dispatchEvent('compositionstart');
+      await mp.locator('#answer').press('Enter');
+      assert.equal(await mp.locator('body').getAttribute('data-phase'),'answering');
+      await mp.locator('#answer').dispatchEvent('compositionend');
+    }
+    await mp.locator('#answer').press('Enter');
+    await mp.waitForFunction(()=>document.body.dataset.phase==='landed');
+  }
+  await mp.locator('#next-btn').click();
+  await mp.waitForFunction(()=>document.body.dataset.phase==='done');
+  const chineseState=await mp.evaluate(()=>JSON.parse(window.render_game_to_text()));
+  assert.equal(chineseState.mode,'practice');
+  assert.equal(chineseState.results.length,7);
+  assert.ok(chineseState.results.every(r=>r.score>0));
+  await mp.reload();
+  await mp.waitForFunction(()=>document.body.dataset.phase==='done');
+  await mp.locator('[data-review="3"]').click();
+  await mp.locator('.review-expanded').nth(3).locator('li[data-answer="钨"]').waitFor({timeout:10000});
+  report.push({mobile:'pass',chinesePractice:'pass',keyboardHeight:'pass'});
   await writeFile(output+'/report.json',JSON.stringify({report,errors},null,2));assert.deepEqual(errors,[]);console.log(JSON.stringify({ok:true,output,checks:report.map(r=>Object.keys(r)),errors}));
 }finally{await browser.close();}

@@ -17,7 +17,7 @@ No generative AI model is available or called by this game. The models.md filena
 - Shareable results
 - Low-power and colorblind modes
 
-Gameplay language: English. Help and AI questions: English and Chinese.
+Gameplay: English daily and practice dives, plus a Simplified Chinese sample practice dive. Help and AI questions: English and Chinese.
 
 Answers are validated server-side against prepared entries, with normalization, known aliases and conservative typo correction. Reference answer snapshots may differ from the original game in aliases or subsequent edits. Daily reference synchronization uses public endpoints, caches the snapshot in D1, and falls back to a clearly identified sample practice bank when unavailable.
 

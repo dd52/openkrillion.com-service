@@ -1,0 +1,3541 @@
+{
+  "source": "ProtoQA crowdsourced development split",
+  "attribution": "Michael Boratko, Xiang Lorraine Li, Tim O’Gorman, Rajarshi Das, Dan Le, and Andrew McCallum (2020)",
+  "paper": "https://aclanthology.org/2020.emnlp-main.85/",
+  "sourceFile": "https://github.com/iesl/protoqa-data/blob/master/data/dev/dev.crowdsourced.jsonl",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://github.com/iesl/protoqa-data/blob/master/LICENSE",
+  "lang": "zh",
+  "reviewStatus": "draft",
+  "adaptation": "改写为简体中文，补充常用中文别名，并剔除部分与题意明显不符的答案组。",
+  "tierMethod": "暂沿用原英文调查的频次分档，仍需根据中国大陆玩家的试玩结果校准。",
+  "surveyLanguage": "en",
+  "prompts": [
+    {
+      "id": "protoqa-r1q1",
+      "text": "初次见面时，对方的哪件事很难猜到？",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "年龄",
+          "tier": "plankton",
+          "aliases": [
+            "年纪",
+            "岁数"
+          ],
+          "responseCount": 35
+        },
+        {
+          "answer": "最喜欢的颜色",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 28
+        },
+        {
+          "answer": "姓名",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "过去的经历",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "父亲的名字",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "体重",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "内衣",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q2",
+      "text": "什么情况会让老师请家长到学校来？",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "孩子不守纪律",
+          "tier": "plankton",
+          "aliases": [
+            "违纪"
+          ],
+          "responseCount": 33
+        },
+        {
+          "answer": "打架",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 30
+        },
+        {
+          "answer": "孩子生病",
+          "tier": "schooler",
+          "aliases": [
+            "生病"
+          ],
+          "responseCount": 16
+        },
+        {
+          "answer": "成绩差",
+          "tier": "rare",
+          "aliases": [
+            "学习成绩不好"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "逃课",
+          "tier": "rare",
+          "aliases": [
+            "旷课"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "成绩优秀",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "和老师谈话",
+          "tier": "deepcut",
+          "aliases": [
+            "沟通"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "缴学费",
+          "tier": "deepcut",
+          "aliases": [
+            "学费"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q3",
+      "text": "你觉得僧人通常不会拥有什么东西？",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "枪",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 22
+        },
+        {
+          "answer": "成人用品",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 18
+        },
+        {
+          "answer": "私家车",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 16
+        },
+        {
+          "answer": "毒品",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "配偶",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "钱",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "十字架",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "头发",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "长裤",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "纹身",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q5",
+      "text": "平时出门上班前，人们通常会做什么？",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "洗澡",
+          "tier": "plankton",
+          "aliases": [
+            "淋浴"
+          ],
+          "responseCount": 43
+        },
+        {
+          "answer": "吃早饭",
+          "tier": "plankton",
+          "aliases": [
+            "吃早餐"
+          ],
+          "responseCount": 30
+        },
+        {
+          "answer": "穿衣服",
+          "tier": "rare",
+          "aliases": [
+            "换衣服"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "拿钥匙",
+          "tier": "rare",
+          "aliases": [
+            "带钥匙"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "刷牙",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "道别",
+          "tier": "deepcut",
+          "aliases": [
+            "说再见"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "慢跑",
+          "tier": "deepcut",
+          "aliases": [
+            "跑步"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "祈祷",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q7",
+      "text": "说出一种个头跟人头差不多大的瓜果或蔬菜。",
+      "respondentCount": 99,
+      "answers": [
+        {
+          "answer": "南瓜",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 54
+        },
+        {
+          "answer": "卷心菜",
+          "tier": "plankton",
+          "aliases": [
+            "包菜",
+            "圆白菜"
+          ],
+          "responseCount": 21
+        },
+        {
+          "answer": "西瓜",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 17
+        },
+        {
+          "answer": "黄瓜",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "花椰菜",
+          "tier": "deepcut",
+          "aliases": [
+            "菜花",
+            "花菜"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "土豆",
+          "tier": "deepcut",
+          "aliases": [
+            "马铃薯",
+            "洋芋"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "番茄",
+          "tier": "deepcut",
+          "aliases": [
+            "西红柿"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q8",
+      "text": "出门旅行时，人们可能会暂时放弃哪些平时的享受？",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "住在自己家里",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 23
+        },
+        {
+          "answer": "开自己的车",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 15
+        },
+        {
+          "answer": "看电视",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "独用卫生间",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "住酒店",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "换洗衣服",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "舒适的生活",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "喝酒",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "和家人相处",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "私人空间",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q9",
+      "text": "说出一项需要不少装备的运动。",
+      "respondentCount": 99,
+      "answers": [
+        {
+          "answer": "美式橄榄球",
+          "tier": "plankton",
+          "aliases": [
+            "美式足球"
+          ],
+          "responseCount": 36
+        },
+        {
+          "answer": "冰球",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 23
+        },
+        {
+          "answer": "足球",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "棒球",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "高尔夫球",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "越野摩托",
+          "tier": "deepcut",
+          "aliases": [
+            "摩托车越野赛"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "篮球",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "击剑",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "跳高",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "跳伞",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "单板滑雪",
+          "tier": "deepcut",
+          "aliases": [
+            "滑雪"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "游泳",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "网球",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q10",
+      "text": "有人会把自家车库改成什么地方？",
+      "respondentCount": 81,
+      "answers": [
+        {
+          "answer": "活动室",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 29
+        },
+        {
+          "answer": "商店",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 17
+        },
+        {
+          "answer": "工作间",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "酒吧",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "卧室",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "储藏室",
+          "tier": "rare",
+          "aliases": [
+            "杂物间",
+            "仓库"
+          ],
+          "responseCount": 6
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q11",
+      "text": "说出一种能保护孩子安全的人、物品或措施。",
+      "respondentCount": 97,
+      "answers": [
+        {
+          "answer": "头盔",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 40
+        },
+        {
+          "answer": "父母",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "报警电话",
+          "tier": "schooler",
+          "aliases": [
+            "110",
+            "紧急求助电话"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "婴儿床",
+          "tier": "rare",
+          "aliases": [
+            "儿童床"
+          ],
+          "responseCount": 8
+        },
+        {
+          "answer": "门锁",
+          "tier": "rare",
+          "aliases": [
+            "安全锁"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "照看孩子",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "尿布",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "疫苗",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "监控摄像头",
+          "tier": "deepcut",
+          "aliases": [
+            "监控"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "学步车",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q12",
+      "text": "在哪里可能看到一根杆子或立柱？",
+      "respondentCount": 90,
+      "answers": [
+        {
+          "answer": "街边",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 56
+        },
+        {
+          "answer": "舞厅",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "北极",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "墙边",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "升旗台",
+          "tier": "deepcut",
+          "aliases": [
+            "旗杆旁"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "公园",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "高尔夫球场",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "消防站",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q14",
+      "text": "什么东西可能会卡在头发里？",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "口香糖",
+          "tier": "plankton",
+          "aliases": [
+            "泡泡糖"
+          ],
+          "responseCount": 23
+        },
+        {
+          "answer": "梳子",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 21
+        },
+        {
+          "answer": "钩子",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 16
+        },
+        {
+          "answer": "虱子",
+          "tier": "schooler",
+          "aliases": [
+            "头虱"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "灰尘",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "树叶",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "头皮屑",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "手指",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "线头",
+          "tier": "deepcut",
+          "aliases": [
+            "细线"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "垃圾",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q16",
+      "text": "说出一件办公室里常见、家里未必有的设备或用品。",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "打印机",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 37
+        },
+        {
+          "answer": "办公桌",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 15
+        },
+        {
+          "answer": "电脑",
+          "tier": "schooler",
+          "aliases": [
+            "计算机"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "订书机",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "铅笔",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "咖啡机",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "打字机",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "安防系统",
+          "tier": "deepcut",
+          "aliases": [
+            "门禁系统"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q19",
+      "text": "说出一种你可能愿意捐助的公益事业。",
+      "respondentCount": 93,
+      "answers": [
+        {
+          "answer": "癌症防治",
+          "tier": "plankton",
+          "aliases": [
+            "癌症研究"
+          ],
+          "responseCount": 34
+        },
+        {
+          "answer": "儿童救助",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 16
+        },
+        {
+          "answer": "扶贫",
+          "tier": "schooler",
+          "aliases": [
+            "帮助贫困家庭"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "献血",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "慈善救助",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "紧急家庭救助",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "应对气候变化",
+          "tier": "deepcut",
+          "aliases": [
+            "环保"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "动物保护",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "宗教公益",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r1q20",
+      "text": "为了吸引顾客进店，商家可能会免费送什么？",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "免费食品",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 34
+        },
+        {
+          "answer": "试用装",
+          "tier": "plankton",
+          "aliases": [
+            "样品",
+            "小样"
+          ],
+          "responseCount": 26
+        },
+        {
+          "answer": "优惠券",
+          "tier": "schooler",
+          "aliases": [
+            "折扣券"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "咖啡",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "宣传册",
+          "tier": "rare",
+          "aliases": [
+            "传单"
+          ],
+          "responseCount": 5
+        },
+        {
+          "answer": "香水",
+          "tier": "deepcut",
+          "aliases": [
+            "香水小样"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "购物袋",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "苹果手机",
+          "tier": "deepcut",
+          "aliases": [
+            "iPhone"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q3",
+      "text": "说出一道会用到奶酪的菜、点心或小吃。",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "披萨",
+          "tier": "plankton",
+          "aliases": [
+            "比萨"
+          ],
+          "responseCount": 27
+        },
+        {
+          "answer": "奶酪通心粉",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 25
+        },
+        {
+          "answer": "奶酪面包",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "芝士蛋糕",
+          "tier": "rare",
+          "aliases": [
+            "奶酪蛋糕"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "意式千层面",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "奶酪火锅",
+          "tier": "deepcut",
+          "aliases": [
+            "芝士火锅"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "委内瑞拉甜玉米饼",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "加奶酪的墨西哥玉米片",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "墨西哥奶酪馅饼",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "法式奶酪土豆泥",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "奶酪夹心玉米饼",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "香脆奶酪薄片",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "奶酪面条",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "法式奶酪烤土豆",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "奶酪条",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q4",
+      "text": "说出一个人们戴手套的理由。",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "保暖",
+          "tier": "plankton",
+          "aliases": [
+            "怕冷",
+            "天气冷"
+          ],
+          "responseCount": 38
+        },
+        {
+          "answer": "打扫卫生",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "做手术",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "保护双手",
+          "tier": "rare",
+          "aliases": [
+            "保护手"
+          ],
+          "responseCount": 9
+        },
+        {
+          "answer": "干活",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "打拳击",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "防止手弄脏",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "讲卫生",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "防割伤",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "为了好看",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q5",
+      "text": "说出一个能看出两人是朋友的表现。",
+      "respondentCount": 91,
+      "answers": [
+        {
+          "answer": "拥抱",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 35
+        },
+        {
+          "answer": "互相信任",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 19
+        },
+        {
+          "answer": "经常一起玩",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "经常聊天",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "一起笑",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "经常打电话",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "互相打招呼",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "互相支持",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "彼此友善",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q6",
+      "text": "说出一样家里会定期或时不时换新的东西。",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "灯泡",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 23
+        },
+        {
+          "answer": "卫生纸",
+          "tier": "schooler",
+          "aliases": [
+            "厕纸"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "扫帚",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "食品",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "家具",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "窗帘",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "电视机",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "绿植",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "油漆",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "装饰画",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "餐具",
+          "tier": "deepcut",
+          "aliases": [
+            "碗碟"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "电池",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "围栏",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "钥匙",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "净水器滤芯",
+          "tier": "deepcut",
+          "aliases": [
+            "滤芯"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q7",
+      "text": "父母常叮嘱孩子别做什么？",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "捣乱",
+          "tier": "plankton",
+          "aliases": [
+            "调皮"
+          ],
+          "responseCount": 31
+        },
+        {
+          "answer": "吸烟",
+          "tier": "schooler",
+          "aliases": [
+            "抽烟"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "打架",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "偷东西",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "乱跑",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "撒谎",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "说脏话",
+          "tier": "deepcut",
+          "aliases": [
+            "骂人"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "和陌生人说话",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "独自过马路",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "看色情内容",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "早恋",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "睡懒觉",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q8",
+      "text": "说出一份需要熬夜值班的工作。",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "夜班保安",
+          "tier": "plankton",
+          "aliases": [
+            "保安"
+          ],
+          "responseCount": 63
+        },
+        {
+          "answer": "医生",
+          "tier": "schooler",
+          "aliases": [
+            "值班医生"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "调酒师",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "警察",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "快餐店夜班员工",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "空中交通管制员",
+          "tier": "deepcut",
+          "aliases": [
+            "空管员"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "值夜班的程序员",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "出租车司机",
+          "tier": "deepcut",
+          "aliases": [
+            "夜班司机"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q9",
+      "text": "学员可能会对健身教练有什么抱怨？",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "太严格",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 41
+        },
+        {
+          "answer": "排课不方便",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 15
+        },
+        {
+          "answer": "欺负学员",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 13
+        },
+        {
+          "answer": "身上有异味",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "太烦人",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "脾气不好",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "着装不合适",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "收费太高",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "饮食要求",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "训练强度太大",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q10",
+      "text": "说出一样父母发现孩子有了之后，可能会批评孩子的东西或习惯。",
+      "respondentCount": 85,
+      "answers": [
+        {
+          "answer": "毒品",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "坏习惯",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "纹身",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "来历不明的钱",
+          "tier": "schooler",
+          "aliases": [
+            "来路不明的钱"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "总说没时间",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "房间乱",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "枪支",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "想法偏激",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "成绩不好",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "打工影响学习",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q11",
+      "text": "说出一件你会和好朋友做、通常不会和陌生人做的事。",
+      "respondentCount": 97,
+      "answers": [
+        {
+          "answer": "一起玩",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 29
+        },
+        {
+          "answer": "分享秘密",
+          "tier": "schooler",
+          "aliases": [
+            "说心里话"
+          ],
+          "responseCount": 15
+        },
+        {
+          "answer": "拥抱",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "一起喝酒",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 13
+        },
+        {
+          "answer": "在对方家过夜",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "聊天",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "一起开玩笑",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "发生性关系",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "一起过生日",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "借钱",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "一起跑步",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q12",
+      "text": "住独栋房子的人可能会买什么，而住公寓的人通常不会买？",
+      "respondentCount": 87,
+      "answers": [
+        {
+          "answer": "园艺剪",
+          "tier": "plankton",
+          "aliases": [
+            "修枝剪"
+          ],
+          "responseCount": 19
+        },
+        {
+          "answer": "游泳池",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 19
+        },
+        {
+          "answer": "烟囱",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "汽车",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "狗",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "钢琴",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "烧烤架",
+          "tier": "deepcut",
+          "aliases": [
+            "烤炉"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "庭院用品",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "房屋保险",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q14",
+      "text": "高中毕业后，如果不马上上大学，还可以做什么？",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "工作",
+          "tier": "plankton",
+          "aliases": [
+            "就业",
+            "找工作"
+          ],
+          "responseCount": 68
+        },
+        {
+          "answer": "踢足球",
+          "tier": "schooler",
+          "aliases": [
+            "做运动"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "参加培训",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "休息一阵",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "旅行",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "自学",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "参军",
+          "tier": "deepcut",
+          "aliases": [
+            "当兵"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "创业",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q15",
+      "text": "说出一件人们上了年纪也常常记得的人或事。",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "初恋",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 30
+        },
+        {
+          "answer": "父母",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 20
+        },
+        {
+          "answer": "名字",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "童年",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "生日",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "旅行",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "不愉快的经历",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "青春岁月",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "取得的成就",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "毕业典礼",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "纪念日",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "酷暑",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q18",
+      "text": "说出一件日常生活中可能发生、通常不会上新闻的事。",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "轻微受伤",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 49
+        },
+        {
+          "answer": "上班",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 20
+        },
+        {
+          "answer": "开心的事",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "性生活",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "网购被骗",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "看见不明飞行物",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q19",
+      "text": "说出一种会跳的东西，或一种人们会跳过、跳上去的东西。",
+      "respondentCount": 89,
+      "answers": [
+        {
+          "answer": "袋鼠",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 30
+        },
+        {
+          "answer": "青蛙",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 15
+        },
+        {
+          "answer": "兔子",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "蚱蜢",
+          "tier": "rare",
+          "aliases": [
+            "蝗虫"
+          ],
+          "responseCount": 7
+        },
+        {
+          "answer": "围栏",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "蹦床",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "篮球",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "床",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "跳高运动员",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "狗",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "人",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "跳绳",
+          "tier": "deepcut",
+          "aliases": [
+            "绳子"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q20",
+      "text": "在超市里，早餐麦片旁边的货架上可能摆着什么？",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "饼干",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 39
+        },
+        {
+          "answer": "牛奶",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 26
+        },
+        {
+          "answer": "燕麦",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 13
+        },
+        {
+          "answer": "面包",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "坚果",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "巧克力",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "能量棒",
+          "tier": "deepcut",
+          "aliases": [
+            "营养棒"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "勺子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "玉米片零食",
+          "tier": "deepcut",
+          "aliases": [
+            "多力多滋"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "蛋黄酱",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "沙拉",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q21",
+      "text": "做披萨可能需要用到什么食材？",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "奶酪",
+          "tier": "plankton",
+          "aliases": [
+            "芝士"
+          ],
+          "responseCount": 47
+        },
+        {
+          "answer": "面粉",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 32
+        },
+        {
+          "answer": "番茄",
+          "tier": "schooler",
+          "aliases": [
+            "西红柿"
+          ],
+          "responseCount": 13
+        },
+        {
+          "answer": "意式辣香肠",
+          "tier": "deepcut",
+          "aliases": [
+            "意大利辣香肠"
+          ],
+          "responseCount": 2
+        },
+        {
+          "answer": "黄油",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "火腿",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "酵母",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q23",
+      "text": "在高中美式橄榄球比赛里，教练可能会喊什么？",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "上",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 29
+        },
+        {
+          "answer": "跑",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 26
+        },
+        {
+          "answer": "冲啊",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "加油",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "防守",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "外侧",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "达阵",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "犯规",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "得分",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q25",
+      "text": "有些人为什么更愿意养猫而不是养狗？",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "不会乱叫",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 22
+        },
+        {
+          "answer": "爱干净",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 17
+        },
+        {
+          "answer": "体型小",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "可爱",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "过敏",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "能抓老鼠",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "更独立",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "不用遛",
+          "tier": "deepcut",
+          "aliases": [
+            "不用遛猫"
+          ],
+          "responseCount": 3
+        },
+        {
+          "answer": "聪明",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "喂养方便",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "忠诚",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "乖巧",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "个人喜好",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "体味轻",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q27",
+      "text": "看牙医做检查时，人们可能会做什么？",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "张嘴",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 23
+        },
+        {
+          "answer": "闭眼",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 21
+        },
+        {
+          "answer": "想事情",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 15
+        },
+        {
+          "answer": "说话",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "紧张",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "看手机",
+          "tier": "rare",
+          "aliases": [
+            "玩手机"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "等待",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "看电视",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "喊啊",
+          "tier": "deepcut",
+          "aliases": [
+            "发出啊声"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q30",
+      "text": "开车途中，什么情况会让人靠边停车？",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "车坏了",
+          "tier": "plankton",
+          "aliases": [
+            "抛锚",
+            "车辆故障"
+          ],
+          "responseCount": 28
+        },
+        {
+          "answer": "接电话",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 15
+        },
+        {
+          "answer": "发生事故",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "想小便",
+          "tier": "schooler",
+          "aliases": [
+            "想上小号"
+          ],
+          "responseCount": 10
+        },
+        {
+          "answer": "交警示意停车",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "紧急情况",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "有牛挡路",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "犯困",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "喝了酒",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "帮别人",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "照顾孩子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "看地图",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "吃东西",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "想起忘带东西",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "没油了",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "想大便",
+          "tier": "deepcut",
+          "aliases": [
+            "想上大号"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "堵车",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "想吐",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q31",
+      "text": "除了鸟，说出一种有人会养在笼子里的动物。",
+      "respondentCount": 98,
+      "answers": [
+        {
+          "answer": "仓鼠",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 40
+        },
+        {
+          "answer": "猴子",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "兔子",
+          "tier": "schooler",
+          "aliases": [
+            "宠物兔"
+          ],
+          "responseCount": 11
+        },
+        {
+          "answer": "蛇",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "小鼠",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "狮子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "狗",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "大鼠",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q32",
+      "text": "孩子可能因为什么不愿和另一个孩子做朋友？",
+      "respondentCount": 85,
+      "answers": [
+        {
+          "answer": "被欺负",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 42
+        },
+        {
+          "answer": "年龄差太大",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 13
+        },
+        {
+          "answer": "不喜欢对方",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "害羞",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "打过架",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "嫉妒",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "家庭背景不同",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "性别不同",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "玩不到一块",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q35",
+      "text": "说出一种在政府机构之外可能很有影响力的职业。",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "企业负责人",
+          "tier": "plankton",
+          "aliases": [
+            "首席执行官",
+            "CEO"
+          ],
+          "responseCount": 24
+        },
+        {
+          "answer": "律师",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 13
+        },
+        {
+          "answer": "演员",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "医生",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "工程师",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "会计师",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "教宗",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "老师",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "音乐家",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "经纪人",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "机场负责人",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "运动员",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "承包商",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "记者",
+          "tier": "deepcut",
+          "aliases": [
+            "新闻工作者"
+          ],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q37",
+      "text": "什么事可能让你一气之下不理最好的朋友？",
+      "respondentCount": 91,
+      "answers": [
+        {
+          "answer": "背叛",
+          "tier": "plankton",
+          "aliases": [
+            "出卖朋友"
+          ],
+          "responseCount": 43
+        },
+        {
+          "answer": "吵架",
+          "tier": "plankton",
+          "aliases": [
+            "争吵"
+          ],
+          "responseCount": 20
+        },
+        {
+          "answer": "嫉妒",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 11
+        },
+        {
+          "answer": "背后说坏话",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "欠钱不还",
+          "tier": "deepcut",
+          "aliases": [
+            "欠债"
+          ],
+          "responseCount": 4
+        },
+        {
+          "answer": "出了紧急状况",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "打嗝",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q38",
+      "text": "说出一件买来以后可以用很久的东西。",
+      "respondentCount": 97,
+      "answers": [
+        {
+          "answer": "手机",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 20
+        },
+        {
+          "answer": "房子",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 15
+        },
+        {
+          "answer": "可长期保存的食品",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "汽车",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "衣服",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "冰箱",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "厨具",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "洗发水",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "床",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "扫帚",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "铁砧",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "球",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "自行车",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "人造圣诞树",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "餐具",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "游泳池",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q39",
+      "text": "说出一件电影里经常出现、现实中却很少有人做的事。",
+      "respondentCount": 87,
+      "answers": [
+        {
+          "answer": "谋杀",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 18
+        },
+        {
+          "answer": "跳伞",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "打斗",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "和陌生人发生性关系",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "狂奔",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "突然唱起歌",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "说走就走的旅行",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "慢动作接吻",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "独自走夜路",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "郑重道歉",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "搞恶作剧",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "舍己救人",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q40",
+      "text": "说出一样小时候害怕、长大后就不太怕的东西或事情。",
+      "respondentCount": 93,
+      "answers": [
+        {
+          "answer": "黑暗",
+          "tier": "plankton",
+          "aliases": [
+            "天黑",
+            "怕黑"
+          ],
+          "responseCount": 26
+        },
+        {
+          "answer": "鬼",
+          "tier": "schooler",
+          "aliases": [
+            "鬼魂"
+          ],
+          "responseCount": 14
+        },
+        {
+          "answer": "死亡",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "小丑",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "怪物",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "床底下的怪人",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "蜘蛛",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "动物",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "恐怖片",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "看医生",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "变老",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "闪电",
+          "tier": "deepcut",
+          "aliases": [
+            "打雷"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "一个人住",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "警察",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "带孩子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q42",
+      "text": "什么情况会让人改签返程航班？",
+      "respondentCount": 91,
+      "answers": [
+        {
+          "answer": "紧急情况",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 33
+        },
+        {
+          "answer": "天气不好",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 29
+        },
+        {
+          "answer": "生病",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "忘带东西",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "行程耽误",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "工作安排",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "钱不够",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "收到坏消息",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q43",
+      "text": "快递员在收件人的院子里看到什么，可能会停下不敢进去？",
+      "respondentCount": 93,
+      "answers": [
+        {
+          "answer": "狗",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 61
+        },
+        {
+          "answer": "尸体",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "杂草太高",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "蛇",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "谢绝送货的牌子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "没穿衣服的人",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "枪",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "狗粪",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "车辆挡路",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "瓶子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "自行车",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "扫帚",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "晾晒的衣服",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "玩具",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "喷水装置",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q44",
+      "text": "预算紧张时，人们可能会选择买小一点的什么？",
+      "respondentCount": 92,
+      "answers": [
+        {
+          "answer": "房子",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 23
+        },
+        {
+          "answer": "一份食物",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "狗",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "椅子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "电视机",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "汽车",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "球",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "书",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "手机",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "手镯",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q45",
+      "text": "生活中什么情况可能让人体重下降？",
+      "respondentCount": 95,
+      "answers": [
+        {
+          "answer": "运动",
+          "tier": "plankton",
+          "aliases": [
+            "锻炼"
+          ],
+          "responseCount": 35
+        },
+        {
+          "answer": "控制饮食",
+          "tier": "plankton",
+          "aliases": [
+            "节食"
+          ],
+          "responseCount": 30
+        },
+        {
+          "answer": "抑郁",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "生病",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "压力",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "性生活",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "调整生活习惯",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q46",
+      "text": "在有给小费习惯的餐厅里，什么会让你愿意多给服务员一些小费？",
+      "respondentCount": 96,
+      "answers": [
+        {
+          "answer": "服务好",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 36
+        },
+        {
+          "answer": "照顾周到",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 29
+        },
+        {
+          "answer": "举止得体",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "态度亲切",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "上菜快",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "长得好看",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "有礼貌",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "帮忙争取优惠",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "对客人好",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "为人善良",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "给了好的点餐建议",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q47",
+      "text": "说出一样你可能会故意打破、拆开或掰断的东西。",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "玻璃",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 40
+        },
+        {
+          "answer": "纸",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 8
+        },
+        {
+          "answer": "鸡蛋",
+          "tier": "rare",
+          "aliases": [
+            "蛋壳"
+          ],
+          "responseCount": 6
+        },
+        {
+          "answer": "铅笔",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "花瓶",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 6
+        },
+        {
+          "answer": "饼干",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 5
+        },
+        {
+          "answer": "镜子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "手机",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 4
+        },
+        {
+          "answer": "气球",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "冰块",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "包装",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 2
+        },
+        {
+          "answer": "瓶口封条",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "椅子",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "吉他",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "旧灯具",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "窗户",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    },
+    {
+      "id": "protoqa-r2q49",
+      "text": "在哪儿你可能和那里的工作人员聊很久？",
+      "respondentCount": 94,
+      "answers": [
+        {
+          "answer": "酒吧",
+          "tier": "plankton",
+          "aliases": [],
+          "responseCount": 31
+        },
+        {
+          "answer": "医院",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 14
+        },
+        {
+          "answer": "银行",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 12
+        },
+        {
+          "answer": "公园",
+          "tier": "schooler",
+          "aliases": [],
+          "responseCount": 10
+        },
+        {
+          "answer": "办公室",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 9
+        },
+        {
+          "answer": "服装店",
+          "tier": "rare",
+          "aliases": [],
+          "responseCount": 7
+        },
+        {
+          "answer": "电影院",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 3
+        },
+        {
+          "answer": "理发店",
+          "tier": "deepcut",
+          "aliases": [
+            "发廊"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "汽车经销店",
+          "tier": "deepcut",
+          "aliases": [
+            "4S店"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "教堂",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "消防站",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "政务服务大厅",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "图书馆",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        },
+        {
+          "answer": "修车行",
+          "tier": "deepcut",
+          "aliases": [
+            "汽修店"
+          ],
+          "responseCount": 1
+        },
+        {
+          "answer": "休息室",
+          "tier": "deepcut",
+          "aliases": [],
+          "responseCount": 1
+        }
+      ]
+    }
+  ]
+}
